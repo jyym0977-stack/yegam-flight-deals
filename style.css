@@ -177,6 +177,7 @@ body {
 .result-count { color: var(--muted); font-size: 13px; margin: 14px 0 0; }
 
 /* 섹션 */
+#promoSection { scroll-margin-top: 110px; }
 .section-head { margin: 34px 0 14px; border-top: 1px solid var(--ink); padding-top: 18px; }
 .section-head h2 { margin: 0; font-size: 21px; font-weight: 900; letter-spacing: -0.01em; }
 .section-head p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }

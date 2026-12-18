@@ -37,7 +37,11 @@ function currentFilters() {
 
 function filteredDeals() {
   const f = currentFilters();
+  const seen = new Set();
   let list = data.deals.filter((d) => {
+    const key = [d.source, d.departureCode, d.arrivalCode, d.departDate, d.returnDate, d.price].join("|");
+    if (seen.has(key)) return false;
+    seen.add(key);
     const isCapital = CAPITAL.has(d.departureCode);
     if (activeTab === "capital" ? !isCapital : isCapital) return false;
     if (f.region && d.region !== f.region) return false;
