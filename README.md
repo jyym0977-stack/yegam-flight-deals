@@ -55,3 +55,5 @@ python3 -m http.server 8000             # http://localhost:8000 에서 확인
 이전 데이터가 유지되며, 페이지의 마지막 확인 시각으로 알 수 있습니다.
 
 공개 주소: https://jyym0977-stack.github.io/yegam-flight-deals/
+
+<!-- refresh -->
