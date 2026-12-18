@@ -202,6 +202,25 @@ def modetour_headers():
     }
 
 
+def modetour_search_url(dep, arr, continent_code, depart, ret):
+    """예약 페이지 직행은 '정상적인 경로로 접근' 팝업에 막히므로,
+    노선·날짜가 미리 선택된 공동구매항공 검색 화면으로 연결한다."""
+    query = {
+        "departureCity": dep,
+        "continentCode": continent_code or "",
+        "arrivalCity": arr,
+        "departureDate": depart or "",
+        "arrivalDate": ret or depart or "",
+        "page": 1,
+        "itemCount": 200,
+        "sort": "Lowest",
+    }
+    return (
+        f"{MODETOUR_WEB}/flights/discount-flight?query="
+        + urllib.parse.quote(json.dumps(query, separators=(",", ":")))
+    )
+
+
 def fetch_modetour():
     headers = modetour_headers()
     time.sleep(REQUEST_INTERVAL)
@@ -267,10 +286,7 @@ def fetch_modetour():
                     "seatsLeft": (item.get("rSeat") or {}).get("web"),
                     "discountRate": adult.get("discountRate"),
                     "region": CONTINENT_REGION.get(code) or REGION_BY_CODE.get(arr, "기타"),
-                    "url": (
-                        f"{MODETOUR_WEB}/flights/discount-flight/reservation-page"
-                        f"?id={stock_no}&adult=1&child=0&infant=0&step=1"
-                    ),
+                    "url": modetour_search_url(dep, arr, code, depart, ret),
                 }
             if len(items) < 200:
                 break
