@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-18T20:23:51+09:00",
+ "generatedAt": "2026-12-18T20:28:42+09:00",
  "sources": {
   "ttang": {
    "label": "땡처리닷컴",
    "ok": true,
    "count": 63,
-   "checkedAt": "2026-12-18T20:23:24+09:00",
+   "checkedAt": "2026-12-18T20:27:46+09:00",
    "error": null,
    "stale": false
   },
   "modetour": {
    "label": "모두투어 공동구매",
-   "ok": true,
+   "ok": false,
    "count": 1429,
-   "checkedAt": "2026-12-18T20:23:50+09:00",
-   "error": null,
-   "stale": false
+   "checkedAt": "2026-12-18T20:28:41+09:00",
+   "error": "연결 실패: <urlopen error timed out> (https://b2c-api.modetour.com/DiscountFlight/GetArrivals)",
+   "stale": true
   },
   "koreanair": {
    "label": "대한항공 프로모션",
    "ok": false,
    "count": 5,
-   "checkedAt": "2026-12-18T20:23:51+09:00",
+   "checkedAt": "2026-12-18T20:28:42+09:00",
    "error": "HTTP 403 Forbidden (https://www.koreanair.com/contents/promotion/list)",
    "stale": true
   }
