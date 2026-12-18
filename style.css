@@ -85,21 +85,32 @@ body {
   background: var(--bg);
   border-bottom: 1px solid var(--line);
 }
-.tabs-inner { display: flex; gap: 0; }
+.tabs-inner {
+  display: flex;
+  gap: 6px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
 .tab {
   flex: 1;
   appearance: none;
-  border: 0;
-  border-bottom: 3px solid transparent;
-  background: transparent;
-  padding: 16px 8px 13px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  padding: 16px 8px;
   font: inherit;
-  font-size: 16px;
-  font-weight: 700;
-  color: var(--muted);
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: #5c5c5c;
   cursor: pointer;
 }
-.tab.is-active { color: var(--mugwort-deep); border-bottom-color: var(--mugwort); }
+.tab.is-active {
+  color: #fff;
+  background: var(--mugwort-deep);
+  border-color: var(--mugwort-deep);
+  box-shadow: 0 4px 14px rgba(71, 86, 61, 0.35);
+}
 
 /* 필터 */
 .filters { padding: 24px 0 8px; }
