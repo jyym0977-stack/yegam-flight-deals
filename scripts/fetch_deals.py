@@ -1,0 +1,418 @@
+#!/usr/bin/env python3
+"""특가 항공권 수집 스크립트 (표준 라이브러리만 사용).
+
+출처:
+  - 땡처리닷컴 오늘오픈 목록 (HTML)
+  - 모두투어 공동구매(할인항공) 공개 API
+  - 대한항공 프로모션 목록 (봇 차단 시 실패로 기록하고 이전 데이터 유지)
+
+원칙:
+  - 요청 간격을 두고, 403/429 등 차단 응답이 오면 우회하지 않고 중단한다.
+  - 한 출처가 실패하면 그 출처의 이전 데이터를 그대로 유지하고(stale 표시),
+    전체 data.json을 빈 값으로 덮어쓰지 않는다.
+  - 모두투어 가격은 항공료+유류할증료+제세공과금 총액으로 저장한다.
+"""
+import base64
+import datetime
+import html
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_PATH = ROOT / "data.json"
+USER_AGENT = "Mozilla/5.0 (compatible; flight-deals-public/0.1; +https://github.com/)"
+REQUEST_INTERVAL = 0.7  # seconds between requests to the same site
+KST = datetime.timezone(datetime.timedelta(hours=9))
+
+CAPITAL_DEPARTURES = {"ICN", "GMP"}
+
+# 도착 공항 코드 -> 지역 (필터용). 없는 코드는 '기타'.
+REGION_BY_CODE = {}
+for _region, _codes in {
+    "일본": "NRT HND KIX FUK CTS NGO OKA SDJ KMJ HIJ UKB OIT MYJ TAK KOJ ASJ HKD AOJ FSZ IBR",
+    "동남아": "DAD CXR SGN HAN PQC BKK DMK HKT CNX CEI MNL CEB KLO TAG PPS DPS CGK SUB KUL PEN SIN BWN VTE LPQ RGN PNH REP BTH MDC",
+    "중국·대만·홍콩": "PEK PKX PVG SHA CAN SZX HKG TPE TSA KHH RMQ XMN FOC TAO DLC HRB SHE YNJ CKG TFU XIY HGH NKG TSN CSX CGQ KMG SYX HAK MFM YNJ",
+    "괌·사이판·남태평양": "GUM SPN ROR NAN",
+    "유럽": "LHR CDG FRA MCO FCO MXP VIE PRG AMS BUD LIS IST BCN MAD ZRH MUC BER HEL CPH ARN OSL DUB",
+    "미주": "LAX JFK EWR SFO SEA HNL ORD DFW ATL IAD BOS YVR YYZ YYC",
+    "오세아니아": "SYD MEL BNE PER AKL",
+    "중동·기타": "DXB DOH AUH DEL BOM CMB KTM UBN TAS ALA",
+}.items():
+    for _c in _codes.split():
+        REGION_BY_CODE[_c] = _region
+
+CONTINENT_REGION = {
+    "ASIA": "동남아",
+    "JPN": "일본",
+    "CHI": "중국·대만·홍콩",
+    "EUR": "유럽",
+    "AMCA": "미주",
+    "SOPA": "괌·사이판·남태평양",
+}
+
+
+class SourceError(Exception):
+    pass
+
+
+def now_iso():
+    return datetime.datetime.now(KST).isoformat(timespec="seconds")
+
+
+def http_get(url, headers=None, timeout=25):
+    req_headers = {
+        "User-Agent": USER_AGENT,
+        "Accept-Language": "ko-KR,ko;q=0.9",
+    }
+    if headers:
+        req_headers.update(headers)
+    req = urllib.request.Request(url, headers=req_headers)
+    last_error = None
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.status, resp.read()
+        except urllib.error.HTTPError as e:
+            # 403/429 등은 차단으로 보고 우회하지 않는다.
+            raise SourceError(f"HTTP {e.code} {e.reason} ({url.split('?')[0]})") from e
+        except (urllib.error.URLError, ConnectionError) as e:
+            last_error = e
+            if attempt == 0:
+                time.sleep(3)
+    raise SourceError(f"연결 실패: {last_error} ({url.split('?')[0]})")
+
+
+def clean_text(fragment):
+    text = re.sub(r"<[^>]+>", " ", fragment or "")
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def parse_price(text):
+    m = re.search(r"([\d,]+)\s*원", text or "")
+    return int(m.group(1).replace(",", "")) if m else None
+
+
+def yyyymmdd_to_iso(s):
+    s = re.sub(r"\D", "", s or "")
+    if len(s) == 8:
+        return f"{s[:4]}-{s[4:6]}-{s[6:8]}"
+    return None
+
+
+# ---------------------------------------------------------------- 땡처리닷컴
+TTANG_LIST_URL = "https://www.ttang.com/ttangair/search/discount/index.do"
+
+
+def fetch_ttang():
+    deals = []
+    page = 1
+    while page <= 10:
+        url = f"{TTANG_LIST_URL}?page={page}&scale=20"
+        _, body = http_get(url)
+        text = body.decode("utf-8", errors="replace")
+        rows = re.findall(r"<tr[^>]*>(.*?)</tr>", text, re.S)
+        found = 0
+        for row in rows:
+            link = re.search(
+                r'data-minimumCnt="(?P<min>\d+)"[^>]*data-depCity="(?P<dep>[A-Z]{3})"'
+                r'[^>]*data-airlineCode="(?P<arr>[A-Z]{3})"[^>]*data-masterId="(?P<mid>[^"]+)"'
+                r'[^>]*data-fromSupplyDt="(?P<from>\d{8})"[^>]*data-toSupplyDt="(?P<to>\d{8})"',
+                row,
+            )
+            if not link:
+                continue
+            cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
+            if len(cells) < 7:
+                continue
+            dep_name = clean_text(cells[0])
+            arr_name = clean_text(cells[1])
+            airline = clean_text(cells[2])
+            price = parse_price(clean_text(cells[6]))
+            if price is None:
+                continue
+            dep, arr = link.group("dep"), link.group("arr")
+            date_from = yyyymmdd_to_iso(link.group("from"))
+            date_to = yyyymmdd_to_iso(link.group("to"))
+            deals.append({
+                "id": f"ttang:{link.group('mid')}",
+                "source": "ttang",
+                "sourceLabel": "땡처리닷컴",
+                "departureCode": dep,
+                "departureName": dep_name,
+                "arrivalCode": arr,
+                "arrivalName": arr_name,
+                "airline": airline,
+                "departDate": date_from,
+                "returnDate": None,
+                "dateLabel": f"{date_from} ~ {date_to} 출발 가능" if date_from and date_to else "",
+                "tripDays": None,
+                "price": price,
+                "priceNote": "왕복 · 세금 포함 최저가~",
+                "minPax": int(link.group("min")),
+                "seatsLeft": None,
+                "discountRate": None,
+                "region": REGION_BY_CODE.get(arr, "기타"),
+                # fare_detail.do 팝업을 직접 열면 예약 버튼이 동작하지 않으므로
+                # 부모 목록 페이지를 노선으로 필터링한 주소로 연결한다.
+                "url": f"{TTANG_LIST_URL}?dep0={dep}&schMultiArrCityCode={arr}",
+            })
+            found += 1
+        if found == 0:
+            break
+        page += 1
+        time.sleep(REQUEST_INTERVAL)
+    if not deals:
+        raise SourceError("땡처리닷컴 목록에서 상품을 찾지 못했습니다 (페이지 구조 변경 가능)")
+    return deals
+
+
+# ------------------------------------------------------------------- 모두투어
+MODETOUR_API = "https://b2c-api.modetour.com"
+MODETOUR_WEB = "https://www.modetour.com"
+
+
+def modetour_headers():
+    """모두투어 웹이 방문자에게 발급하는 공개 헤더를 같은 방식으로 받아온다."""
+    qs = urllib.parse.urlencode({"domain": MODETOUR_WEB + "/", "deviceType": "DVTPC"})
+    _, body = http_get(
+        f"{MODETOUR_WEB}/api/website/mode-header?{qs}",
+        headers={"Accept": "application/json"},
+    )
+    payload = json.loads(body)
+    result = payload.get("result") or {}
+    if not payload.get("isOK") or not result.get("apiKey"):
+        raise SourceError("모두투어 공개 헤더 발급 실패")
+    header_value = base64.b64encode(json.dumps({
+        "WebSiteNo": result["webSiteNo"],
+        "CompanyNo": result["companyNo"],
+        "DeviceType": result.get("deviceType") or "DVTPC",
+        "ApiKey": result["apiKey"],
+    }).encode()).decode()
+    return {
+        "Accept": "application/json",
+        "ModeWebApiReqHeader": header_value,
+        "Origin": MODETOUR_WEB,
+        "Referer": f"{MODETOUR_WEB}/flights/discount-flight",
+    }
+
+
+def fetch_modetour():
+    headers = modetour_headers()
+    time.sleep(REQUEST_INTERVAL)
+
+    _, body = http_get(f"{MODETOUR_API}/DiscountFlight/GetArrivals", headers=headers)
+    continents = json.loads(body).get("result") or []
+    if not continents:
+        raise SourceError("모두투어 도착 지역 목록이 비어 있습니다")
+
+    today = datetime.date.today()
+    window_end = today + datetime.timedelta(days=120)
+    deals = {}
+    for continent in continents:
+        code = continent.get("code")
+        if not code:
+            continue
+        country_by_arrival = {}
+        for arrival in continent.get("arrivals") or []:
+            country_by_arrival[arrival.get("code")] = arrival.get("countryName")
+        page = 1
+        while page <= 15:
+            params = {
+                "departureCity": "",
+                "continentCode": code,
+                "arrivalCity": "",
+                "departureDate": today.isoformat(),
+                "arrivalDate": window_end.isoformat(),
+                "page": page,
+                "itemCount": 200,
+            }
+            url = f"{MODETOUR_API}/DiscountFlight/GetList?" + urllib.parse.urlencode(params)
+            _, body = http_get(url, headers=headers)
+            items = json.loads(body).get("result") or []
+            for item in items:
+                stock_no = item.get("stockPackageNo")
+                adult = item.get("adult") or {}
+                # 총액 = 항공료(value) + 유류할증료(tax) + 제세공과금(tax2)
+                price = (adult.get("value") or 0) + (adult.get("tax") or 0) + (adult.get("tax2") or 0)
+                dep = (item.get("departure") or {}).get("code")
+                arr = (item.get("arrival") or {}).get("code")
+                if not stock_no or not dep or not arr or not price:
+                    continue
+                depart = (item.get("sDate") or {}).get("value")
+                ret = (item.get("eDate") or {}).get("value")
+                days = item.get("day")
+                deals[stock_no] = {
+                    "id": f"modetour:{stock_no}",
+                    "source": "modetour",
+                    "sourceLabel": "모두투어 공동구매",
+                    "departureCode": dep,
+                    "departureName": (item.get("departure") or {}).get("value") or dep,
+                    "arrivalCode": arr,
+                    "arrivalName": (item.get("arrival") or {}).get("value") or arr,
+                    "countryName": country_by_arrival.get(arr),
+                    "airline": (item.get("air") or {}).get("value") or "",
+                    "departDate": depart,
+                    "returnDate": ret,
+                    "dateLabel": f"{depart} 출발 · {ret} 귀국" if depart and ret else (depart or ""),
+                    "tripDays": days,
+                    "price": price,
+                    "priceNote": "왕복 · 유류·제세 포함 총액",
+                    "minPax": 1,
+                    "seatsLeft": (item.get("rSeat") or {}).get("web"),
+                    "discountRate": adult.get("discountRate"),
+                    "region": CONTINENT_REGION.get(code) or REGION_BY_CODE.get(arr, "기타"),
+                    "url": (
+                        f"{MODETOUR_WEB}/flights/discount-flight/reservation-page"
+                        f"?id={stock_no}&adult=1&child=0&infant=0&step=1"
+                    ),
+                }
+            if len(items) < 200:
+                break
+            page += 1
+            time.sleep(REQUEST_INTERVAL)
+        time.sleep(REQUEST_INTERVAL)
+    if not deals:
+        raise SourceError("모두투어 공동구매 목록이 비어 있습니다")
+    return list(deals.values())
+
+
+# ------------------------------------------------------------------- 대한항공
+KOREANAIR_PROMO_LIST = "https://www.koreanair.com/contents/promotion/list"
+
+
+def fetch_koreanair():
+    """프로모션 목록 페이지를 읽는다. 봇 차단(403)이면 실패로 기록한다."""
+    _, body = http_get(KOREANAIR_PROMO_LIST)
+    text = body.decode("utf-8", errors="replace")
+    promos = []
+    seen = set()
+    for href, title in re.findall(
+        r'href="(/contents/promotion/list/\d{4}/[A-Za-z0-9_-]+)[^"]*"[^>]*>(.*?)</a>',
+        text, re.S,
+    ):
+        title = clean_text(title)
+        if href in seen or len(title) < 4:
+            continue
+        seen.add(href)
+        promos.append({
+            "id": f"koreanair:{href.rsplit('/', 1)[-1]}",
+            "title": title,
+            "benefit": "",
+            "period": "",
+            "travelPeriod": "",
+            "url": "https://www.koreanair.com" + href,
+            "sourceLabel": "대한항공",
+        })
+    if not promos:
+        raise SourceError("대한항공 프로모션 목록을 해석하지 못했습니다 (페이지 구조 변경 가능)")
+    return promos
+
+
+# ----------------------------------------------------------------------- 병합
+def load_previous():
+    if DATA_PATH.exists():
+        try:
+            return json.loads(DATA_PATH.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            return {}
+    return {}
+
+
+def annotate(deals, previous_deals):
+    """이전 데이터와 비교해 신규/가격 하락/마감 임박 표시를 붙인다."""
+    prev_by_id = {d["id"]: d for d in previous_deals}
+    today = datetime.date.today()
+    for deal in deals:
+        flags = []
+        prev = prev_by_id.get(deal["id"])
+        if previous_deals and prev is None:
+            flags.append("new")
+        if prev and deal["price"] < prev.get("price", deal["price"]):
+            flags.append("priceDrop")
+            deal["prevPrice"] = prev["price"]
+        deal["firstSeen"] = (prev or {}).get("firstSeen") or now_iso()
+        depart = deal.get("departDate")
+        closing = False
+        if deal.get("seatsLeft") is not None and deal["seatsLeft"] <= 3:
+            closing = True
+        if depart:
+            try:
+                days_left = (datetime.date.fromisoformat(depart) - today).days
+                if deal["source"] == "modetour" and 0 <= days_left <= 7:
+                    closing = True
+            except ValueError:
+                pass
+        if closing:
+            flags.append("closingSoon")
+        deal["flags"] = flags
+    return deals
+
+
+def main():
+    previous = load_previous()
+    prev_deals = previous.get("deals") or []
+    prev_promos = previous.get("promos") or []
+    prev_sources = previous.get("sources") or {}
+
+    sources = {}
+    all_deals = []
+
+    for key, label, fetcher in [
+        ("ttang", "땡처리닷컴", fetch_ttang),
+        ("modetour", "모두투어 공동구매", fetch_modetour),
+    ]:
+        try:
+            deals = fetcher()
+            sources[key] = {"label": label, "ok": True, "count": len(deals),
+                            "checkedAt": now_iso(), "error": None, "stale": False}
+            all_deals.extend(deals)
+            print(f"[ok] {label}: {len(deals)}건")
+        except Exception as e:  # 출처 단위 실패는 기록하고 이전 데이터를 유지
+            kept = [d for d in prev_deals if d.get("source") == key]
+            sources[key] = {"label": label, "ok": False, "count": len(kept),
+                            "checkedAt": now_iso(), "error": str(e), "stale": bool(kept)}
+            all_deals.extend(kept)
+            print(f"[실패] {label}: {e} (이전 데이터 {len(kept)}건 유지)", file=sys.stderr)
+        time.sleep(REQUEST_INTERVAL)
+
+    try:
+        promos = fetch_koreanair()
+        sources["koreanair"] = {"label": "대한항공 프로모션", "ok": True, "count": len(promos),
+                                "checkedAt": now_iso(), "error": None, "stale": False}
+        print(f"[ok] 대한항공 프로모션: {len(promos)}건")
+    except Exception as e:
+        promos = prev_promos
+        sources["koreanair"] = {"label": "대한항공 프로모션", "ok": False, "count": len(promos),
+                                "checkedAt": now_iso(), "error": str(e), "stale": bool(promos)}
+        print(f"[실패] 대한항공 프로모션: {e} (이전 데이터 {len(promos)}건 유지)", file=sys.stderr)
+
+    if not all_deals and not promos:
+        print("모든 출처 수집에 실패해 data.json을 덮어쓰지 않습니다.", file=sys.stderr)
+        return 1
+
+    all_deals = annotate(all_deals, prev_deals)
+    all_deals.sort(key=lambda d: (d["price"], d.get("departDate") or "9999"))
+
+    payload = {
+        "generatedAt": now_iso(),
+        "sources": sources,
+        "deals": all_deals,
+        "promos": promos,
+    }
+    DATA_PATH.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
+    )
+    capital = sum(1 for d in all_deals if d["departureCode"] in CAPITAL_DEPARTURES)
+    print(f"data.json 저장: 전체 {len(all_deals)}건 (인천·김포 {capital} / 지방 {len(all_deals) - capital}), "
+          f"프로모션 {len(promos)}건")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

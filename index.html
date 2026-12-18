@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>특별한 가격으로 떠나는 여행! · 특가 항공권</title>
+<meta name="description" content="인천·김포 출발과 지방 출발 특가 항공권을 한곳에 모아 주기적으로 업데이트합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">YEGAM &nbsp;·&nbsp; FLIGHT DEALS</p>
+    <h1>특별한 가격으로<br>떠나는 여행!</h1>
+    <p class="hero-brand">예쁘고 감각적인 삶을 위한 여행을 떠나요 <em>by 예감</em></p>
+    <p class="hero-sub">날짜만 조금 열어두면, 같은 연차로 훨씬 싸게 떠날 수 있어요.<br>
+    인천·김포 출발부터 지방 출발까지, 지금 열려 있는 특가만 모았어요.</p>
+    <p class="hero-meta" id="heroMeta">불러오는 중…</p>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="출발지 선택">
+  <div class="wrap tabs-inner">
+    <button type="button" class="tab is-active" id="tabCapital" data-tab="capital">인천·김포 출발</button>
+    <button type="button" class="tab" id="tabLocal" data-tab="local">지방 출발</button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section class="filters" aria-label="검색과 필터">
+    <input type="search" id="searchInput" placeholder="어디로 떠나고 싶으세요? (예: 다낭, 오사카)" autocomplete="off">
+    <div class="filter-row">
+      <select id="regionSelect" aria-label="지역">
+        <option value="">모든 지역</option>
+      </select>
+      <select id="priceSelect" aria-label="가격 상한">
+        <option value="">가격 전체</option>
+        <option value="200000">20만원 이하</option>
+        <option value="300000">30만원 이하</option>
+        <option value="500000">50만원 이하</option>
+        <option value="1000000">100만원 이하</option>
+      </select>
+      <select id="sortSelect" aria-label="정렬">
+        <option value="price">가격 낮은 순</option>
+        <option value="date">출발 임박 순</option>
+        <option value="discount">할인율 높은 순</option>
+      </select>
+      <label class="check"><input type="checkbox" id="soloCheck"> 1인 예약 가능만</label>
+    </div>
+    <p class="result-count" id="resultCount"></p>
+  </section>
+
+  <section id="promoSection" hidden>
+    <div class="section-head">
+      <h2>할인 쿠폰 프로모션</h2>
+      <p>날짜별 고정가가 아니라, 예약할 때 쿠폰으로 할인받는 특가예요.</p>
+    </div>
+    <div class="promo-grid" id="promoGrid"></div>
+  </section>
+
+  <section id="dealSection">
+    <div id="dealList"></div>
+    <div class="more-row">
+      <button type="button" id="moreButton" class="more-button" hidden>더 보기</button>
+    </div>
+    <p class="empty" id="emptyMessage" hidden>조건에 맞는 특가가 없어요. 날짜나 지역을 조금 열어보세요.</p>
+  </section>
+
+  <section class="follow-cta">
+    <p>더 많은 라이프팁과 특가 업데이트는 인스타그램에서 만나요.</p>
+    <a href="https://www.instagram.com/yegam_song/" target="_blank" rel="noopener">@yegam_song 팔로우하기</a>
+  </section>
+
+  <footer class="footer">
+    <p>가격과 좌석은 수시로 바뀌고 금방 마감될 수 있어요. <strong>최종 가격·좌석·취소 규정은 예약 페이지에서 꼭 확인</strong>해주세요.</p>
+    <p>특가 항공권은 일정이 정해져 있고, 변경·환불이 안 되는 경우가 많아요. 성수기에는 특가가 거의 없으니 일정이 유동적일 때 체크하는 게 좋아요.</p>
+    <p class="footer-meta" id="footerMeta"></p>
+  </footer>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
