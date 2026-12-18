@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-18T20:19:16+09:00",
+ "generatedAt": "2026-12-18T20:23:51+09:00",
  "sources": {
   "ttang": {
    "label": "땡처리닷컴",
    "ok": true,
    "count": 63,
-   "checkedAt": "2026-12-18T20:18:50+09:00",
+   "checkedAt": "2026-12-18T20:23:24+09:00",
    "error": null,
    "stale": false
   },
   "modetour": {
    "label": "모두투어 공동구매",
    "ok": true,
-   "count": 1430,
-   "checkedAt": "2026-12-18T20:19:16+09:00",
+   "count": 1429,
+   "checkedAt": "2026-12-18T20:23:50+09:00",
    "error": null,
    "stale": false
   },
@@ -21,7 +21,7 @@
    "label": "대한항공 프로모션",
    "ok": false,
    "count": 5,
-   "checkedAt": "2026-12-18T20:19:16+09:00",
+   "checkedAt": "2026-12-18T20:23:51+09:00",
    "error": "HTTP 403 Forbidden (https://www.koreanair.com/contents/promotion/list)",
    "stale": true
   }
@@ -3658,32 +3658,6 @@
    "url": "https://www.modetour.com/flights/discount-flight/reservation-page?id=20211074&adult=1&child=0&infant=0&step=1",
    "firstSeen": "2026-12-18T20:07:22+09:00",
    "flags": []
-  },
-  {
-   "id": "modetour:20122767",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "FUK",
-   "arrivalName": "후쿠오카",
-   "countryName": "일본",
-   "airline": "이스타항공",
-   "departDate": "2027-01-04",
-   "returnDate": "2027-01-06",
-   "dateLabel": "2027-01-04 출발 · 2027-01-06 귀국",
-   "tripDays": 3,
-   "price": 349000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 1,
-   "discountRate": 77,
-   "region": "일본",
-   "url": "https://www.modetour.com/flights/discount-flight/reservation-page?id=20122767&adult=1&child=0&infant=0&step=1",
-   "firstSeen": "2026-12-18T20:07:22+09:00",
-   "flags": [
-    "closingSoon"
-   ]
   },
   {
    "id": "modetour:20045844",
