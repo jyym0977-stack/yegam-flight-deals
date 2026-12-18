@@ -53,6 +53,24 @@ body {
   font-size: 13px;
   color: #fff;
 }
+.hero-follow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin: 18px 0 0;
+  color: #eef1e9;
+  font-size: 13px;
+}
+.hero-follow a {
+  padding: 5px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 999px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
 
 /* 탭 */
 .tabs {
