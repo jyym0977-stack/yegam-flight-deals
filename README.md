@@ -53,3 +53,5 @@ python3 -m http.server 8000             # http://localhost:8000 에서 확인
 첫 Actions 실행에서 확인할 것: 해외 서버에서 각 출처 접속이 막히지 않는지
 (워크플로 로그의 `[ok]` / `[실패]` 줄). 막히는 출처가 있으면 그 출처는
 이전 데이터가 유지되며, 페이지의 마지막 확인 시각으로 알 수 있습니다.
+
+공개 주소: https://jyym0977-stack.github.io/yegam-flight-deals/
