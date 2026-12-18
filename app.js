@@ -63,6 +63,14 @@ function filteredDeals() {
   return list;
 }
 
+const WEEKDAYS = ["일", "월", "화", "수", "목", "금", "토"];
+function withWeekday(label) {
+  return String(label || "").replace(/(\d{4})-(\d{2})-(\d{2})/g, (m, y, mo, da) => {
+    const day = new Date(Date.UTC(+y, +mo - 1, +da)).getUTCDay();
+    return `${m}(${WEEKDAYS[day]})`;
+  });
+}
+
 function dealCard(d) {
   const badges = (d.flags || [])
     .filter((flag) => FLAG_LABEL[flag])
@@ -77,7 +85,7 @@ function dealCard(d) {
   return `<article class="card">
     <div class="badges">${badges}${extra.join("")}</div>
     <div class="route">${esc(d.departureName)}<span class="arrow">→</span>${esc(d.arrivalName)}</div>
-    <div class="meta">${esc(d.airline)}${trip}<br>${esc(d.dateLabel)}</div>
+    <div class="meta">${esc(d.airline)}${trip}<br>${esc(withWeekday(d.dateLabel))}</div>
     <div class="price-row">
       <div>${prev}<div class="price">${won(d.price)}<small>${esc(d.priceNote)}</small></div></div>
       <a class="book" href="${esc(d.url)}" target="_blank" rel="noopener">예약하기</a>
