@@ -57,3 +57,5 @@ python3 -m http.server 8000             # http://localhost:8000 에서 확인
 공개 주소: https://jyym0977-stack.github.io/yegam-flight-deals/
 
 <!-- refresh -->
+
+<!-- refresh 2026-12-19 00:05 -->
