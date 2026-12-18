@@ -8,6 +8,7 @@ const FLAG_LABEL = { new: ["신규", ""], priceDrop: ["가격 하락", "hot"], c
 
 let data = { deals: [], promos: [], sources: {}, generatedAt: null };
 let activeTab = "capital";
+let activeRegion = "";
 let shown = PAGE_SIZE;
 
 const $ = (id) => document.getElementById(id);
@@ -27,7 +28,7 @@ function formatDateTime(iso) {
 function currentFilters() {
   return {
     query: $("searchInput").value.trim(),
-    region: $("regionSelect").value,
+    region: activeRegion,
     maxPrice: Number($("priceSelect").value) || Infinity,
     sort: $("sortSelect").value,
     solo: $("soloCheck").checked,
@@ -158,12 +159,31 @@ async function init() {
   $("footerMeta").textContent =
     `마지막 확인 ${formatDateTime(data.generatedAt)} · 몇 시간마다 자동으로 새로 확인해요.`;
 
-  const regions = [...new Set(data.deals.map((d) => d.region).filter(Boolean))].sort();
-  for (const region of regions) {
-    const opt = document.createElement("option");
-    opt.value = region;
-    opt.textContent = region;
-    $("regionSelect").appendChild(opt);
+  const REGION_CHIPS = [
+    ["", "전체"],
+    ["동남아", "동남아"],
+    ["일본", "일본"],
+    ["중국·대만·홍콩", "중국"],
+    ["괌·사이판·남태평양", "남태평양"],
+    ["유럽", "유럽"],
+    ["미주", "미주"],
+    ["오세아니아", "오세아니아"],
+    ["기타", "기타"],
+  ];
+  const presentRegions = new Set(data.deals.map((d) => d.region).filter(Boolean));
+  for (const [value, label] of REGION_CHIPS) {
+    if (value && !presentRegions.has(value)) continue;
+    const chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "region-chip" + (value === activeRegion ? " is-active" : "");
+    chip.textContent = label;
+    chip.addEventListener("click", () => {
+      activeRegion = value;
+      document.querySelectorAll(".region-chip").forEach((c) =>
+        c.classList.toggle("is-active", c === chip));
+      resetAndRender();
+    });
+    $("regionChips").appendChild(chip);
   }
 
   document.querySelectorAll(".tab").forEach((tab) => {
@@ -173,7 +193,7 @@ async function init() {
       resetAndRender();
     });
   });
-  ["searchInput", "regionSelect", "priceSelect", "sortSelect", "soloCheck"].forEach((id) => {
+  ["searchInput", "priceSelect", "sortSelect", "soloCheck"].forEach((id) => {
     $(id).addEventListener("input", resetAndRender);
     $(id).addEventListener("change", resetAndRender);
   });

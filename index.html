@@ -36,11 +36,9 @@
 
 <main class="wrap">
   <section class="filters" aria-label="검색과 필터">
+    <div class="region-chips" id="regionChips" role="group" aria-label="대륙·지역 선택"></div>
     <input type="search" id="searchInput" placeholder="어디로 떠나고 싶으세요? (예: 다낭, 오사카)" autocomplete="off">
     <div class="filter-row">
-      <select id="regionSelect" aria-label="지역">
-        <option value="">모든 지역</option>
-      </select>
       <select id="priceSelect" aria-label="가격 상한">
         <option value="">가격 전체</option>
         <option value="200000">20만원 이하</option>

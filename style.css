@@ -125,6 +125,29 @@ body {
 
 /* 필터 */
 .filters { padding: 24px 0 8px; }
+.region-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.region-chip {
+  appearance: none;
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  padding: 9px 18px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  color: #5c5c5c;
+  cursor: pointer;
+}
+.region-chip.is-active {
+  background: var(--mugwort-deep);
+  border-color: var(--mugwort-deep);
+  color: #fff;
+}
 .filters input[type="search"] {
   width: 100%;
   padding: 14px 16px;
