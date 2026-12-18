@@ -185,6 +185,16 @@ async function init() {
     });
     $("regionChips").appendChild(chip);
   }
+  if ((data.promos || []).length) {
+    const promoChip = document.createElement("button");
+    promoChip.type = "button";
+    promoChip.className = "region-chip promo-chip";
+    promoChip.textContent = "할인쿠폰 ↓";
+    promoChip.addEventListener("click", () => {
+      $("promoSection").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    $("regionChips").appendChild(promoChip);
+  }
 
   document.querySelectorAll(".tab").forEach((tab) => {
     tab.addEventListener("click", () => {

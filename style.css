@@ -143,6 +143,11 @@ body {
   color: #5c5c5c;
   cursor: pointer;
 }
+.promo-chip {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: #fdf3f0;
+}
 .region-chip.is-active {
   background: var(--mugwort-deep);
   border-color: var(--mugwort-deep);
