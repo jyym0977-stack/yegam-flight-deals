@@ -53,6 +53,12 @@ body {
   font-size: 13px;
   color: #fff;
 }
+.hero-note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: #f3e2c7;
+  word-break: keep-all;
+}
 .hero-follow {
   display: flex;
   flex-wrap: wrap;
