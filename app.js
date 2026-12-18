@@ -154,8 +154,8 @@ async function init() {
   const localCount = data.deals.length - capitalCount;
   $("tabCapital").textContent = `인천·김포 출발 (${capitalCount.toLocaleString("ko-KR")})`;
   $("tabLocal").textContent = `지방 출발 (${localCount.toLocaleString("ko-KR")})`;
-  $("heroMeta").textContent =
-    `지금 열려 있는 특가 ${data.deals.length.toLocaleString("ko-KR")}건 · 마지막 확인 ${formatDateTime(data.generatedAt)}`;
+  $("heroMeta").innerHTML =
+    `<span>지금 열려 있는 특가 ${data.deals.length.toLocaleString("ko-KR")}건</span><span class="meta-sep"> · </span><span>마지막 확인 ${formatDateTime(data.generatedAt)}</span>`;
   $("footerMeta").textContent =
     `마지막 확인 ${formatDateTime(data.generatedAt)} · 몇 시간마다 자동으로 새로 확인해요.`;
 

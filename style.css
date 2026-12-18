@@ -267,7 +267,23 @@ body {
 .footer-meta { color: var(--warm-gray); }
 
 @media (max-width: 560px) {
-  .hero { padding: 40px 0 34px; }
+  .wrap { padding: 0 18px; }
+  .hero { padding: 36px 0 30px; }
+  .eyebrow { font-size: 11px; letter-spacing: 0.18em; margin-bottom: 14px; }
+  .hero h1 { font-size: 34px; line-height: 1.22; margin-bottom: 14px; word-break: keep-all; }
+  .hero-brand, .hero-sub { word-break: keep-all; text-wrap: balance; }
+  .hero-brand { font-size: 15px; line-height: 1.5; }
+  .hero-sub { font-size: 14px; line-height: 1.6; margin-bottom: 18px; }
+  .hero-meta { display: block; padding: 10px 14px; font-size: 13px; line-height: 1.7; }
+  .hero-meta span { white-space: nowrap; }
+  .hero-meta .meta-sep { display: none; }
+  .hero-meta span:last-child { display: block; color: #d9e2cf; }
+  .hero-follow { flex-wrap: nowrap; gap: 8px; font-size: 12px; }
+  .hero-follow > span { word-break: keep-all; }
+  .hero-follow a { flex-shrink: 0; padding: 6px 11px 6px 9px; }
+  .tabs-inner { gap: 14px; padding-top: 12px; padding-bottom: 12px; }
+  .tab { font-size: 15px; padding: 14px 4px; white-space: nowrap; }
+  .region-chips { gap: 7px; }
+  .region-chip { padding: 8px 14px; font-size: 14px; }
   .deal-grid, .promo-grid { grid-template-columns: 1fr; }
-  .tab { font-size: 15px; }
 }
