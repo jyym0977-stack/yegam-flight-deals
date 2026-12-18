@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-18T21:10:06+09:00",
+ "generatedAt": "2026-12-18T21:18:43+09:00",
  "sources": {
   "ttang": {
    "label": "땡처리닷컴",
    "ok": true,
    "count": 63,
-   "checkedAt": "2026-12-18T21:09:41+09:00",
+   "checkedAt": "2026-12-18T21:18:17+09:00",
    "error": null,
    "stale": false
   },
@@ -13,7 +13,7 @@
    "label": "모두투어 공동구매",
    "ok": true,
    "count": 1429,
-   "checkedAt": "2026-12-18T21:10:05+09:00",
+   "checkedAt": "2026-12-18T21:18:42+09:00",
    "error": null,
    "stale": false
   },
@@ -21,7 +21,7 @@
    "label": "대한항공 프로모션",
    "ok": false,
    "count": 5,
-   "checkedAt": "2026-12-18T21:10:06+09:00",
+   "checkedAt": "2026-12-18T21:18:43+09:00",
    "error": "HTTP 403 Forbidden (https://www.koreanair.com/contents/promotion/list)",
    "stale": true
   },
@@ -29,7 +29,7 @@
    "label": "항공사 프로모션 큐레이션",
    "ok": true,
    "count": 7,
-   "checkedAt": "2026-12-18T21:10:06+09:00",
+   "checkedAt": "2026-12-18T21:18:43+09:00",
    "error": null,
    "stale": false
   }
@@ -18805,12 +18805,14 @@
    "price": 486800,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 4,
+   "seatsLeft": 3,
    "discountRate": 68,
    "region": "중국·대만·홍콩",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22CHI%22%2C%22arrivalCity%22%3A%22HKG%22%2C%22departureDate%22%3A%222027-01-12%22%2C%22arrivalDate%22%3A%222027-01-14%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-18T20:07:22+09:00",
-   "flags": []
+   "flags": [
+    "closingSoon"
+   ]
   },
   {
    "id": "modetour:20073968",
