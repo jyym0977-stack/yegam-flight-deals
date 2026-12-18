@@ -282,6 +282,105 @@ def fetch_modetour():
     return list(deals.values())
 
 
+# ------------------------------------------------------- 항공사 프로모션 큐레이션
+# 대한항공 외 항공사 프로모션은 공식 페이지가 JS 렌더링/봇 차단(403)이라
+# 자동 수집이 안정적이지 않아, 공식 페이지에서 확인한 것만 수동 큐레이션한다.
+# validUntil(구매 마감일)이 지나면 병합 단계에서 제외되고 화면에서도 숨겨진다.
+# 새 프로모션을 넣을 때는 공식 페이지 기준으로 제목·혜택·기간·링크를 확인해 추가할 것.
+CURATED_PROMOS = [
+    {
+        "id": "airpremia:final-flight-sale-2026",
+        "title": "2026 전 노선 마지막 할인",
+        "benefit": "이코노미 최대 25% (코드 XMASEY25) · 와이드 프리미엄 최대 20% (코드 XMASWP20)",
+        "period": "구매 2026.12.07 ~ 2026.12.20",
+        "travelPeriod": "출발 ~ 2027.10.30 (노선별 상이)",
+        "url": "https://www.airpremia.com/event/promotionDetail?detailId=410",
+        "sourceLabel": "에어프레미아",
+        "validUntil": "2026-12-20",
+    },
+    {
+        "id": "trinity:earlybird-202612",
+        "title": "국제선 얼리버드 특가",
+        "benefit": "할인코드 DEC26 최대 14% + 국제선 쿠폰 2만원/4만원",
+        "period": "구매 2026.12.10 ~ 2026.12.20",
+        "travelPeriod": "출발 2027.03.01 ~ 2027.10.30 (노선별 상이)",
+        "url": "https://www.trinityairways.com/app/promotion/event/retrieve/lpJCX4P079MqpkYQZ_4Nuw==/end/n",
+        "sourceLabel": "트리니티항공",
+        "validUntil": "2026-12-20",
+    },
+    {
+        "id": "jejuair:2027-jan-mar-sale",
+        "title": "27년 1~3월 출발 특가",
+        "benefit": "항공운임 최대 81% 할인 + 할인 코드",
+        "period": "구매 2026.12.16 ~ 2026.12.22",
+        "travelPeriod": "출발 2027.01 ~ 2027.03",
+        "url": "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004492",
+        "sourceLabel": "제주항공",
+        "validUntil": "2026-12-22",
+    },
+    {
+        "id": "eastar:earlybird-2027-feb-mar",
+        "title": "2월~3월 출발 얼리버드 특가",
+        "benefit": "인천·부산·청주·제주 출발 동남아·일본·중화권 특가 운임",
+        "period": "구매 2026.12.16 ~ 2026.12.22",
+        "travelPeriod": "출발 2027.02.01 ~ 2027.03.31",
+        "url": "https://main.eastarjet.com/event?eventNo=2714&lang=kr",
+        "sourceLabel": "이스타항공",
+        "validUntil": "2026-12-22",
+    },
+    {
+        "id": "jinair:jinlocal12",
+        "title": "김포 출도착 내륙 4개 노선 할인",
+        "benefit": "할인코드 JINLOCAL12 · 항공운임 5% 할인 (여수·사천·울산·부산)",
+        "period": "구매 2026.12.14 ~ 2026.12.23",
+        "travelPeriod": "출발 ~ 2027.03.27 (일부 날짜 제외)",
+        "url": "https://www.jinair.com/promotion/eventView?evntSeq=15834",
+        "sourceLabel": "진에어",
+        "validUntil": "2026-12-23",
+    },
+    {
+        "id": "airbusan:kbcard-202612",
+        "title": "KB국민카드 결제혜택 프로모션",
+        "benefit": "국제선 최대 3만원 · 국내선 2천원 할인 쿠폰 (KB국민카드 결제 시)",
+        "period": "구매 2026.12.03 ~ 2026.12.31",
+        "travelPeriod": "출발 2026.12.03 ~ 2027.02.28",
+        "url": "https://www.airbusan.com/content/common/flynjoy/event/event/20261201_ko",
+        "sourceLabel": "에어부산",
+        "validUntil": "2026-12-31",
+    },
+    {
+        "id": "jinair:najejuda",
+        "title": "제주관광공사와 함께하는 운임 할인 프로모션",
+        "benefit": "할인코드 NAJEJUDA · 제주 노선 편도 1만원, 왕복 2만원 할인",
+        "period": "구매 ~ 2027.01.31",
+        "travelPeriod": "출발 ~ 2027.01.31 (일부 날짜 제외)",
+        "url": "https://www.jinair.com/promotion/eventView?evntSeq=15830",
+        "sourceLabel": "진에어",
+        "validUntil": "2027-01-31",
+    },
+]
+
+
+def merge_promos(koreanair_promos, prev_promos):
+    """큐레이션 + 대한항공(자동 수집/이전 데이터)을 병합한다.
+
+    같은 id면 혜택·기간이 채워진 기존 항목을 우선하고, 구매 마감일이
+    지난 프로모션은 제외한다.
+    """
+    today = datetime.datetime.now(KST).date().isoformat()
+    merged = {}
+    for promo in CURATED_PROMOS:
+        merged[promo["id"]] = dict(promo)
+    for promo in prev_promos:
+        if promo.get("sourceLabel") == "대한항공" or str(promo.get("id", "")).startswith("koreanair:"):
+            merged.setdefault(promo["id"], promo)
+    for promo in koreanair_promos:
+        merged.setdefault(promo["id"], promo)
+    result = [p for p in merged.values() if not p.get("validUntil") or p["validUntil"] >= today]
+    result.sort(key=lambda p: (p.get("validUntil") or "9999", p.get("sourceLabel") or ""))
+    return result
+
+
 # ------------------------------------------------------------------- 대한항공
 KOREANAIR_PROMO_LIST = "https://www.koreanair.com/contents/promotion/list"
 
@@ -382,15 +481,23 @@ def main():
         time.sleep(REQUEST_INTERVAL)
 
     try:
-        promos = fetch_koreanair()
-        sources["koreanair"] = {"label": "대한항공 프로모션", "ok": True, "count": len(promos),
+        koreanair_promos = fetch_koreanair()
+        sources["koreanair"] = {"label": "대한항공 프로모션", "ok": True,
+                                "count": len(koreanair_promos),
                                 "checkedAt": now_iso(), "error": None, "stale": False}
-        print(f"[ok] 대한항공 프로모션: {len(promos)}건")
+        print(f"[ok] 대한항공 프로모션: {len(koreanair_promos)}건")
     except Exception as e:
-        promos = prev_promos
-        sources["koreanair"] = {"label": "대한항공 프로모션", "ok": False, "count": len(promos),
-                                "checkedAt": now_iso(), "error": str(e), "stale": bool(promos)}
-        print(f"[실패] 대한항공 프로모션: {e} (이전 데이터 {len(promos)}건 유지)", file=sys.stderr)
+        koreanair_promos = []
+        kept = [p for p in prev_promos if p.get("sourceLabel") == "대한항공"]
+        sources["koreanair"] = {"label": "대한항공 프로모션", "ok": False, "count": len(kept),
+                                "checkedAt": now_iso(), "error": str(e), "stale": bool(kept)}
+        print(f"[실패] 대한항공 프로모션: {e} (이전 데이터 {len(kept)}건 유지)", file=sys.stderr)
+
+    promos = merge_promos(koreanair_promos, prev_promos)
+    sources["curatedPromos"] = {"label": "항공사 프로모션 큐레이션", "ok": True,
+                                "count": len(CURATED_PROMOS), "checkedAt": now_iso(),
+                                "error": None, "stale": False}
+    print(f"[ok] 항공사 프로모션 병합: 전체 {len(promos)}건")
 
     if not all_deals and not promos:
         print("모든 출처 수집에 실패해 data.json을 덮어쓰지 않습니다.", file=sys.stderr)

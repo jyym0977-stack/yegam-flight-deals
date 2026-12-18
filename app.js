@@ -82,12 +82,14 @@ function dealCard(d) {
 
 function renderPromos() {
   const today = new Date().toISOString().slice(0, 10);
-  const promos = data.promos.filter((p) => !p.validUntil || p.validUntil >= today);
-  const show = activeTab === "capital" && promos.length > 0;
+  const promos = data.promos
+    .filter((p) => !p.validUntil || p.validUntil >= today)
+    .sort((a, b) => (a.validUntil || "9999").localeCompare(b.validUntil || "9999"));
+  const show = promos.length > 0;
   $("promoSection").hidden = !show;
   if (!show) return;
   $("promoGrid").innerHTML = promos.map((p) => `<article class="card promo-card">
-    <div class="badges"><span class="badge">할인 쿠폰</span></div>
+    <div class="badges"><span class="badge">할인 쿠폰</span>${p.sourceLabel ? `<span class="badge plain">${esc(p.sourceLabel)}</span>` : ""}</div>
     <div class="route">${esc(p.title)}</div>
     ${p.benefit ? `<div class="promo-benefit">${esc(p.benefit)}</div>` : ""}
     <div class="meta">${esc(p.period)}${p.travelPeriod ? `<br>${esc(p.travelPeriod)}` : ""}</div>
