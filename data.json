@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-18T20:08:43+09:00",
+ "generatedAt": "2026-12-18T20:19:16+09:00",
  "sources": {
   "ttang": {
    "label": "땡처리닷컴",
    "ok": true,
    "count": 63,
-   "checkedAt": "2026-12-18T20:08:16+09:00",
+   "checkedAt": "2026-12-18T20:18:50+09:00",
    "error": null,
    "stale": false
   },
@@ -13,7 +13,7 @@
    "label": "모두투어 공동구매",
    "ok": true,
    "count": 1430,
-   "checkedAt": "2026-12-18T20:08:42+09:00",
+   "checkedAt": "2026-12-18T20:19:16+09:00",
    "error": null,
    "stale": false
   },
@@ -21,7 +21,7 @@
    "label": "대한항공 프로모션",
    "ok": false,
    "count": 5,
-   "checkedAt": "2026-12-18T20:08:43+09:00",
+   "checkedAt": "2026-12-18T20:19:16+09:00",
    "error": "HTTP 403 Forbidden (https://www.koreanair.com/contents/promotion/list)",
    "stale": true
   }
