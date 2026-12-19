@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-19T22:22:38+09:00",
+ "generatedAt": "2026-12-19T23:23:15+09:00",
  "sources": {
   "ttang": {
    "label": "땡처리닷컴",
-   "ok": false,
+   "ok": true,
    "count": 63,
-   "checkedAt": "2026-12-19T22:22:12+09:00",
-   "error": "HTTP 403 Forbidden (https://www.ttang.com/ttangair/search/discount/index.do)",
-   "stale": true
+   "checkedAt": "2026-12-19T23:22:49+09:00",
+   "error": null,
+   "stale": false
   },
   "modetour": {
    "label": "모두투어 공동구매",
    "ok": true,
    "count": 1426,
-   "checkedAt": "2026-12-19T22:22:37+09:00",
+   "checkedAt": "2026-12-19T23:23:15+09:00",
    "error": null,
    "stale": false
   },
@@ -21,7 +21,7 @@
    "label": "대한항공 프로모션",
    "ok": false,
    "count": 5,
-   "checkedAt": "2026-12-19T22:22:38+09:00",
+   "checkedAt": "2026-12-19T23:23:15+09:00",
    "error": "HTTP 403 Forbidden (https://www.koreanair.com/contents/promotion/list)",
    "stale": true
   },
@@ -29,7 +29,7 @@
    "label": "항공사 프로모션 큐레이션",
    "ok": true,
    "count": 7,
-   "checkedAt": "2026-12-19T22:22:38+09:00",
+   "checkedAt": "2026-12-19T23:23:15+09:00",
    "error": null,
    "stale": false
   }
@@ -455,7 +455,7 @@
    "price": 299000,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 12,
+   "seatsLeft": 11,
    "discountRate": 85,
    "region": "동남아",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-02%22%2C%22arrivalDate%22%3A%222027-01-05%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
