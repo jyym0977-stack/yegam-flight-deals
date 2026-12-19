@@ -3,7 +3,12 @@ name: 특가 데이터 업데이트 및 Pages 배포
 on:
   schedule:
     # 3시간마다 (UTC 기준, 한국 시간으로는 00:17/03:17/06:17/09:17/12:17/15:17/18:17/21:17)
-    - cron: "17 * * * *"
+    - cron: "7 * * * *"
+- cron: "17 * * * *"
+- cron: "27 * * * *"
+- cron: "37 * * * *"
+- cron: "47 * * * *"
+- cron: "57 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
