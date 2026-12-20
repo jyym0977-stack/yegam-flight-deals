@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-21T04:42:43+09:00",
+ "generatedAt": "2026-12-21T07:53:22+09:00",
  "sources": {
   "ttang": {
    "label": "땡처리닷컴",
    "ok": true,
-   "count": 37,
-   "checkedAt": "2026-12-21T04:42:22+09:00",
+   "count": 36,
+   "checkedAt": "2026-12-21T07:53:00+09:00",
    "error": null,
    "stale": false
   },
@@ -13,7 +13,7 @@
    "label": "모두투어 공동구매",
    "ok": true,
    "count": 1424,
-   "checkedAt": "2026-12-21T04:42:42+09:00",
+   "checkedAt": "2026-12-21T07:53:22+09:00",
    "error": null,
    "stale": false
   },
@@ -21,7 +21,7 @@
    "label": "대한항공 프로모션",
    "ok": false,
    "count": 5,
-   "checkedAt": "2026-12-21T04:42:43+09:00",
+   "checkedAt": "2026-12-21T07:53:22+09:00",
    "error": "HTTP 403 Forbidden (https://www.koreanair.com/contents/promotion/list)",
    "stale": true
   },
@@ -29,7 +29,7 @@
    "label": "항공사 프로모션 큐레이션",
    "ok": true,
    "count": 7,
-   "checkedAt": "2026-12-21T04:42:43+09:00",
+   "checkedAt": "2026-12-21T07:53:22+09:00",
    "error": null,
    "stale": false
   }
@@ -12402,29 +12402,6 @@
    "region": "괌·사이판·남태평양",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22SOPA%22%2C%22arrivalCity%22%3A%22GUM%22%2C%22departureDate%22%3A%222027-02-28%22%2C%22arrivalDate%22%3A%222027-03-04%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-18T20:07:22+09:00",
-   "flags": []
-  },
-  {
-   "id": "ttang:9G0455ICNPQC-G15",
-   "source": "ttang",
-   "sourceLabel": "땡처리닷컴",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "PQC",
-   "arrivalName": "푸꾸옥",
-   "airline": "썬푸꾸옥 항공",
-   "departDate": "2026-12-22",
-   "returnDate": null,
-   "dateLabel": "2026-12-22 ~ 2026-12-22 출발 가능",
-   "tripDays": null,
-   "price": 430000,
-   "priceNote": "왕복 · 세금 포함 최저가~",
-   "minPax": 1,
-   "seatsLeft": null,
-   "discountRate": null,
-   "region": "동남아",
-   "url": "https://www.ttang.com/ttangair/search/discount/index.do?dep0=ICN&schMultiArrCityCode=PQC",
-   "firstSeen": "2026-12-18T20:06:27+09:00",
    "flags": []
   },
   {
