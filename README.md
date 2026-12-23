@@ -105,3 +105,7 @@ python3 -m http.server 8000             # http://localhost:8000 에서 확인
 <!-- refresh 2026-12-21 04:38 -->
 
 <!-- refresh 2026-12-21 10:38 -->
+
+<!-- refresh 2026-12-22 00:38 -->
+
+<!-- refresh 2026-12-24 01:08 -->
