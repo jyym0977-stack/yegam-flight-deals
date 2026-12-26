@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-27T04:14:01+09:00",
+ "generatedAt": "2026-12-27T07:50:47+09:00",
  "sources": {
   "ttang": {
    "label": "땡처리닷컴",
-   "ok": true,
+   "ok": false,
    "count": 26,
-   "checkedAt": "2026-12-27T04:13:38+09:00",
-   "error": null,
-   "stale": false
+   "checkedAt": "2026-12-27T07:50:26+09:00",
+   "error": "HTTP 403 Forbidden (https://www.ttang.com/ttangair/search/discount/index.do)",
+   "stale": true
   },
   "modetour": {
    "label": "모두투어 공동구매",
    "ok": true,
    "count": 1124,
-   "checkedAt": "2026-12-27T04:14:01+09:00",
+   "checkedAt": "2026-12-27T07:50:46+09:00",
    "error": null,
    "stale": false
   },
@@ -21,7 +21,7 @@
    "label": "대한항공 프로모션",
    "ok": false,
    "count": 5,
-   "checkedAt": "2026-12-27T04:14:01+09:00",
+   "checkedAt": "2026-12-27T07:50:47+09:00",
    "error": "HTTP 403 Forbidden (https://www.koreanair.com/contents/promotion/list)",
    "stale": true
   },
@@ -29,7 +29,7 @@
    "label": "항공사 프로모션 큐레이션",
    "ok": true,
    "count": 7,
-   "checkedAt": "2026-12-27T04:14:01+09:00",
+   "checkedAt": "2026-12-27T07:50:47+09:00",
    "error": null,
    "stale": false
   }
@@ -4160,7 +4160,6 @@
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22GMP%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22KIX%22%2C%22departureDate%22%3A%222027-01-22%22%2C%22arrivalDate%22%3A%222027-01-24%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-27T04:14:01+09:00",
    "flags": [
-    "new",
     "closingSoon"
    ]
   },
@@ -24977,9 +24976,7 @@
    "region": "동남아",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-14%22%2C%22arrivalDate%22%3A%222027-01-17%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-27T04:14:01+09:00",
-   "flags": [
-    "new"
-   ]
+   "flags": []
   },
   {
    "id": "modetour:20053721",
@@ -25728,7 +25725,6 @@
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22PQC%22%2C%22departureDate%22%3A%222027-01-14%22%2C%22arrivalDate%22%3A%222027-01-17%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-27T04:14:01+09:00",
    "flags": [
-    "new",
     "closingSoon"
    ]
   },
@@ -25974,9 +25970,7 @@
    "region": "동남아",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22VTE%22%2C%22departureDate%22%3A%222027-01-14%22%2C%22arrivalDate%22%3A%222027-01-18%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-27T04:14:01+09:00",
-   "flags": [
-    "new"
-   ]
+   "flags": []
   },
   {
    "id": "modetour:20061994",
