@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-30T18:56:34+09:00",
+ "generatedAt": "2026-12-31T02:30:04+09:00",
  "sources": {
   "ttang": {
    "label": "땡처리닷컴",
    "ok": true,
    "count": 61,
-   "checkedAt": "2026-12-30T18:56:11+09:00",
+   "checkedAt": "2026-12-31T02:29:41+09:00",
    "error": null,
    "stale": false
   },
   "modetour": {
    "label": "모두투어 공동구매",
    "ok": true,
-   "count": 1079,
-   "checkedAt": "2026-12-30T18:56:33+09:00",
+   "count": 1073,
+   "checkedAt": "2026-12-31T02:30:03+09:00",
    "error": null,
    "stale": false
   },
@@ -21,7 +21,7 @@
    "label": "대한항공 프로모션",
    "ok": false,
    "count": 5,
-   "checkedAt": "2026-12-30T18:56:34+09:00",
+   "checkedAt": "2026-12-31T02:30:04+09:00",
    "error": "HTTP 403 Forbidden (https://www.koreanair.com/contents/promotion/list)",
    "stale": true
   },
@@ -29,7 +29,7 @@
    "label": "항공사 프로모션 큐레이션",
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-30T18:56:34+09:00",
+   "checkedAt": "2026-12-31T02:30:04+09:00",
    "error": null,
    "stale": false
   }
@@ -187,30 +187,6 @@
    "flags": []
   },
   {
-   "id": "modetour:20133712",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "PUS",
-   "departureName": "부산",
-   "arrivalCode": "KOJ",
-   "arrivalName": "가고시마",
-   "countryName": "일본",
-   "airline": "제주항공",
-   "departDate": "2027-01-14",
-   "returnDate": "2027-01-16",
-   "dateLabel": "2027-01-14 출발 · 2027-01-16 귀국",
-   "tripDays": 3,
-   "price": 199000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 4,
-   "discountRate": null,
-   "region": "일본",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22KOJ%22%2C%22departureDate%22%3A%222027-01-14%22%2C%22arrivalDate%22%3A%222027-01-16%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-30T09:29:51+09:00",
-   "flags": []
-  },
-  {
    "id": "modetour:20133710",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -298,7 +274,7 @@
    "price": 249000,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 8,
+   "seatsLeft": 5,
    "discountRate": 91,
    "region": "일본",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22FUK%22%2C%22departureDate%22%3A%222027-01-04%22%2C%22arrivalDate%22%3A%222027-01-06%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
@@ -329,32 +305,6 @@
    "region": "동남아",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-06%22%2C%22arrivalDate%22%3A%222027-01-10%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-18T20:07:22+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
-   "id": "modetour:20211037",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "HAN",
-   "arrivalName": "하노이",
-   "countryName": "베트남",
-   "airline": "파라타항공",
-   "departDate": "2027-01-06",
-   "returnDate": "2027-01-09",
-   "dateLabel": "2027-01-06 출발 · 2027-01-09 귀국",
-   "tripDays": 5,
-   "price": 249000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 2,
-   "discountRate": 88,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-06%22%2C%22arrivalDate%22%3A%222027-01-09%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-29T16:43:52+09:00",
    "flags": [
     "closingSoon"
    ]
@@ -597,58 +547,6 @@
    "url": "https://www.ttang.com/ttangair/search/discount/index.do?dep0=ICN&schMultiArrCityCode=CTS",
    "firstSeen": "2026-12-29T01:23:08+09:00",
    "flags": []
-  },
-  {
-   "id": "modetour:20056266",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "BKI",
-   "arrivalName": "코타키나발루",
-   "countryName": "말레이시아",
-   "airline": "제주항공",
-   "departDate": "2027-01-03",
-   "returnDate": "2027-01-07",
-   "dateLabel": "2027-01-03 출발 · 2027-01-07 귀국",
-   "tripDays": 5,
-   "price": 290300,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 1,
-   "discountRate": null,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22BKI%22%2C%22departureDate%22%3A%222027-01-03%22%2C%22arrivalDate%22%3A%222027-01-07%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-23T21:58:22+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
-   "id": "modetour:20056288",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "BKI",
-   "arrivalName": "코타키나발루",
-   "countryName": "말레이시아",
-   "airline": "제주항공",
-   "departDate": "2027-01-04",
-   "returnDate": "2027-01-08",
-   "dateLabel": "2027-01-04 출발 · 2027-01-08 귀국",
-   "tripDays": 5,
-   "price": 290300,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 1,
-   "discountRate": null,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22BKI%22%2C%22departureDate%22%3A%222027-01-04%22%2C%22arrivalDate%22%3A%222027-01-08%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-18T20:07:22+09:00",
-   "flags": [
-    "closingSoon"
-   ]
   },
   {
    "id": "modetour:20059767",
@@ -1349,32 +1247,6 @@
    "flags": []
   },
   {
-   "id": "modetour:20182134",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "CXR",
-   "arrivalName": "나트랑",
-   "countryName": "베트남",
-   "airline": "진에어",
-   "departDate": "2027-01-03",
-   "returnDate": "2027-01-07",
-   "dateLabel": "2027-01-03 출발 · 2027-01-07 귀국",
-   "tripDays": 5,
-   "price": 299000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 1,
-   "discountRate": 99,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22CXR%22%2C%22departureDate%22%3A%222027-01-03%22%2C%22arrivalDate%22%3A%222027-01-07%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-29T01:23:08+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
    "id": "modetour:20128744",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -1391,7 +1263,7 @@
    "price": 299000,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 4,
+   "seatsLeft": 3,
    "discountRate": 67,
    "region": "일본",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22FUK%22%2C%22departureDate%22%3A%222027-01-04%22%2C%22arrivalDate%22%3A%222027-01-07%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
@@ -1598,32 +1470,6 @@
    "region": "동남아",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-09%22%2C%22arrivalDate%22%3A%222027-01-13%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-30T11:44:06+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
-   "id": "modetour:20060645",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "DAD",
-   "arrivalName": "다낭",
-   "countryName": "베트남",
-   "airline": "트리니티 항공",
-   "departDate": "2027-01-10",
-   "returnDate": "2027-01-13",
-   "dateLabel": "2027-01-10 출발 · 2027-01-13 귀국",
-   "tripDays": 5,
-   "price": 299000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 1,
-   "discountRate": 88,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-10%22%2C%22arrivalDate%22%3A%222027-01-13%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-23T04:53:51+09:00",
    "flags": [
     "closingSoon"
    ]
@@ -2389,7 +2235,7 @@
    "price": 321000,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 4,
+   "seatsLeft": 1,
    "discountRate": 81,
    "region": "일본",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22FUK%22%2C%22departureDate%22%3A%222027-01-05%22%2C%22arrivalDate%22%3A%222027-01-07%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
@@ -3092,7 +2938,7 @@
    "price": 339000,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 14,
+   "seatsLeft": 12,
    "discountRate": 71,
    "region": "일본",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22KIX%22%2C%22departureDate%22%3A%222027-01-19%22%2C%22arrivalDate%22%3A%222027-01-22%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
@@ -3553,32 +3399,6 @@
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22KIX%22%2C%22departureDate%22%3A%222027-01-27%22%2C%22arrivalDate%22%3A%222027-01-30%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-29T17:47:33+09:00",
    "flags": []
-  },
-  {
-   "id": "modetour:20180890",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "PQC",
-   "arrivalName": "푸꾸옥",
-   "countryName": "베트남",
-   "airline": "제주항공",
-   "departDate": "2027-01-03",
-   "returnDate": "2027-01-06",
-   "dateLabel": "2027-01-03 출발 · 2027-01-06 귀국",
-   "tripDays": 5,
-   "price": 349000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 4,
-   "discountRate": null,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22PQC%22%2C%22departureDate%22%3A%222027-01-03%22%2C%22arrivalDate%22%3A%222027-01-06%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-18T20:07:22+09:00",
-   "flags": [
-    "closingSoon"
-   ]
   },
   {
    "id": "modetour:20180883",
@@ -4816,32 +4636,6 @@
    ]
   },
   {
-   "id": "modetour:20138120",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "KIX",
-   "arrivalName": "오사카",
-   "countryName": "일본",
-   "airline": "피치항공",
-   "departDate": "2027-01-22",
-   "returnDate": "2027-01-24",
-   "dateLabel": "2027-01-22 출발 · 2027-01-24 귀국",
-   "tripDays": 3,
-   "price": 360000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 1,
-   "discountRate": 51,
-   "region": "일본",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22KIX%22%2C%22departureDate%22%3A%222027-01-22%22%2C%22arrivalDate%22%3A%222027-01-24%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-29T09:42:47+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
    "id": "modetour:20042046",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -5346,32 +5140,6 @@
    "flags": []
   },
   {
-   "id": "modetour:20122744",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "FUK",
-   "arrivalName": "후쿠오카",
-   "countryName": "일본",
-   "airline": "이스타항공",
-   "departDate": "2027-01-10",
-   "returnDate": "2027-01-12",
-   "dateLabel": "2027-01-10 출발 · 2027-01-12 귀국",
-   "tripDays": 3,
-   "price": 362600,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 3,
-   "discountRate": 70,
-   "region": "일본",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22FUK%22%2C%22departureDate%22%3A%222027-01-10%22%2C%22arrivalDate%22%3A%222027-01-12%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-29T16:43:52+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
    "id": "modetour:20122764",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -5414,7 +5182,7 @@
    "price": 369000,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 3,
+   "seatsLeft": 1,
    "discountRate": 55,
    "region": "일본",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22KIX%22%2C%22departureDate%22%3A%222027-01-09%22%2C%22arrivalDate%22%3A%222027-01-11%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
@@ -5668,12 +5436,14 @@
    "price": 369000,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 5,
+   "seatsLeft": 3,
    "discountRate": 69,
    "region": "일본",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22FUK%22%2C%22departureDate%22%3A%222027-01-18%22%2C%22arrivalDate%22%3A%222027-01-20%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-29T17:47:33+09:00",
-   "flags": []
+   "flags": [
+    "closingSoon"
+   ]
   },
   {
    "id": "modetour:20040744",
@@ -8333,6 +8103,33 @@
    ]
   },
   {
+   "id": "modetour:20122996",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "PUS",
+   "departureName": "부산",
+   "arrivalCode": "SHI",
+   "arrivalName": "미야코지마",
+   "countryName": "일본",
+   "airline": "진에어",
+   "departDate": "2027-01-28",
+   "returnDate": "2027-01-31",
+   "dateLabel": "2027-01-28 출발 · 2027-01-31 귀국",
+   "tripDays": 4,
+   "price": 394000,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 3,
+   "discountRate": 71,
+   "region": "일본",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22SHI%22%2C%22departureDate%22%3A%222027-01-28%22%2C%22arrivalDate%22%3A%222027-01-31%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new",
+    "closingSoon"
+   ]
+  },
+  {
    "id": "ttang:7C2163PUSMNL-G4",
    "source": "ttang",
    "sourceLabel": "땡처리닷컴",
@@ -8978,30 +8775,6 @@
    "flags": []
   },
   {
-   "id": "modetour:20135138",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "PUS",
-   "departureName": "부산",
-   "arrivalCode": "KOJ",
-   "arrivalName": "가고시마",
-   "countryName": "일본",
-   "airline": "에어부산",
-   "departDate": "2027-01-22",
-   "returnDate": "2027-01-24",
-   "dateLabel": "2027-01-22 출발 · 2027-01-24 귀국",
-   "tripDays": 3,
-   "price": 399000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 5,
-   "discountRate": 65,
-   "region": "일본",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22KOJ%22%2C%22departureDate%22%3A%222027-01-22%22%2C%22arrivalDate%22%3A%222027-01-24%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-26T23:51:31+09:00",
-   "flags": []
-  },
-  {
    "id": "modetour:20122740",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -9410,84 +9183,6 @@
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22KIX%22%2C%22departureDate%22%3A%222027-01-28%22%2C%22arrivalDate%22%3A%222027-01-31%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-30T18:49:26+09:00",
    "flags": []
-  },
-  {
-   "id": "modetour:20045874",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "PUS",
-   "departureName": "부산",
-   "arrivalCode": "GUM",
-   "arrivalName": "괌",
-   "countryName": "괌",
-   "airline": "에어부산",
-   "departDate": "2027-01-02",
-   "returnDate": "2027-01-06",
-   "dateLabel": "2027-01-02 출발 · 2027-01-06 귀국",
-   "tripDays": 5,
-   "price": 409900,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 8,
-   "discountRate": 82,
-   "region": "괌·사이판·남태평양",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22SOPA%22%2C%22arrivalCity%22%3A%22GUM%22%2C%22departureDate%22%3A%222027-01-02%22%2C%22arrivalDate%22%3A%222027-01-06%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-18T20:07:22+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
-   "id": "modetour:20045885",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "PUS",
-   "departureName": "부산",
-   "arrivalCode": "GUM",
-   "arrivalName": "괌",
-   "countryName": "괌",
-   "airline": "에어부산",
-   "departDate": "2027-01-03",
-   "returnDate": "2027-01-07",
-   "dateLabel": "2027-01-03 출발 · 2027-01-07 귀국",
-   "tripDays": 5,
-   "price": 409900,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 46,
-   "discountRate": 82,
-   "region": "괌·사이판·남태평양",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22SOPA%22%2C%22arrivalCity%22%3A%22GUM%22%2C%22departureDate%22%3A%222027-01-03%22%2C%22arrivalDate%22%3A%222027-01-07%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-18T20:07:22+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
-   "id": "modetour:20045768",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "PUS",
-   "departureName": "부산",
-   "arrivalCode": "GUM",
-   "arrivalName": "괌",
-   "countryName": "괌",
-   "airline": "에어부산",
-   "departDate": "2027-01-04",
-   "returnDate": "2027-01-08",
-   "dateLabel": "2027-01-04 출발 · 2027-01-08 귀국",
-   "tripDays": 5,
-   "price": 409900,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 21,
-   "discountRate": 82,
-   "region": "괌·사이판·남태평양",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22SOPA%22%2C%22arrivalCity%22%3A%22GUM%22%2C%22departureDate%22%3A%222027-01-04%22%2C%22arrivalDate%22%3A%222027-01-08%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-18T20:07:22+09:00",
-   "flags": [
-    "closingSoon"
-   ]
   },
   {
    "id": "modetour:20041974",
@@ -12402,30 +12097,6 @@
    "flags": []
   },
   {
-   "id": "modetour:20248760",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "PUS",
-   "departureName": "부산",
-   "arrivalCode": "FUK",
-   "arrivalName": "후쿠오카",
-   "countryName": "일본",
-   "airline": "에어부산",
-   "departDate": "2027-01-18",
-   "returnDate": "2027-01-20",
-   "dateLabel": "2027-01-18 출발 · 2027-01-20 귀국",
-   "tripDays": 3,
-   "price": 433000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 21,
-   "discountRate": 75,
-   "region": "일본",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22FUK%22%2C%22departureDate%22%3A%222027-01-18%22%2C%22arrivalDate%22%3A%222027-01-20%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-23T04:53:51+09:00",
-   "flags": []
-  },
-  {
    "id": "modetour:20012926",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -13304,6 +12975,32 @@
    "flags": []
   },
   {
+   "id": "modetour:20122775",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "FUK",
+   "arrivalName": "후쿠오카",
+   "countryName": "일본",
+   "airline": "이스타항공",
+   "departDate": "2027-01-28",
+   "returnDate": "2027-01-30",
+   "dateLabel": "2027-01-28 출발 · 2027-01-30 귀국",
+   "tripDays": 3,
+   "price": 449000,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 4,
+   "discountRate": 57,
+   "region": "일본",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22FUK%22%2C%22departureDate%22%3A%222027-01-28%22%2C%22arrivalDate%22%3A%222027-01-30%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new"
+   ]
+  },
+  {
    "id": "modetour:20041961",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -13493,30 +13190,6 @@
    "region": "중국·대만·홍콩",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22CHI%22%2C%22arrivalCity%22%3A%22PVG%22%2C%22departureDate%22%3A%222027-02-24%22%2C%22arrivalDate%22%3A%222027-02-28%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-22T14:43:58+09:00",
-   "flags": []
-  },
-  {
-   "id": "modetour:20248759",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "PUS",
-   "departureName": "부산",
-   "arrivalCode": "FUK",
-   "arrivalName": "후쿠오카",
-   "countryName": "일본",
-   "airline": "에어부산",
-   "departDate": "2027-01-18",
-   "returnDate": "2027-01-20",
-   "dateLabel": "2027-01-18 출발 · 2027-01-20 귀국",
-   "tripDays": 3,
-   "price": 453000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 13,
-   "discountRate": 73,
-   "region": "일본",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22FUK%22%2C%22departureDate%22%3A%222027-01-18%22%2C%22arrivalDate%22%3A%222027-01-20%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-23T04:53:51+09:00",
    "flags": []
   },
   {
@@ -14122,7 +13795,7 @@
    "price": 465900,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 15,
+   "seatsLeft": 13,
    "discountRate": 48,
    "region": "일본",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22KIX%22%2C%22departureDate%22%3A%222027-01-24%22%2C%22arrivalDate%22%3A%222027-01-27%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
@@ -14903,32 +14576,6 @@
    "flags": []
   },
   {
-   "id": "modetour:20084913",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "PUS",
-   "departureName": "부산",
-   "arrivalCode": "CXR",
-   "arrivalName": "나트랑",
-   "countryName": "베트남",
-   "airline": "비엣젯항공",
-   "departDate": "2027-01-12",
-   "returnDate": "2027-01-16",
-   "dateLabel": "2027-01-12 출발 · 2027-01-16 귀국",
-   "tripDays": 5,
-   "price": 480000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 2,
-   "discountRate": 63,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22CXR%22%2C%22departureDate%22%3A%222027-01-12%22%2C%22arrivalDate%22%3A%222027-01-16%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-24T13:12:36+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
    "id": "modetour:20043555",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -15025,6 +14672,33 @@
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22CXR%22%2C%22departureDate%22%3A%222027-01-19%22%2C%22arrivalDate%22%3A%222027-01-22%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-30T18:49:26+09:00",
    "flags": [
+    "closingSoon"
+   ]
+  },
+  {
+   "id": "modetour:20043481",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "PUS",
+   "departureName": "부산",
+   "arrivalCode": "DAD",
+   "arrivalName": "다낭",
+   "countryName": "베트남",
+   "airline": "비엣젯항공",
+   "departDate": "2027-01-21",
+   "returnDate": "2027-01-25",
+   "dateLabel": "2027-01-21 출발 · 2027-01-25 귀국",
+   "tripDays": 5,
+   "price": 480000,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 1,
+   "discountRate": 61,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-21%22%2C%22arrivalDate%22%3A%222027-01-25%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new",
     "closingSoon"
    ]
   },
@@ -15315,32 +14989,6 @@
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22CHI%22%2C%22arrivalCity%22%3A%22TPE%22%2C%22departureDate%22%3A%222027-02-28%22%2C%22arrivalDate%22%3A%222027-03-03%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-22T14:43:58+09:00",
    "flags": []
-  },
-  {
-   "id": "modetour:20044546",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "PUS",
-   "departureName": "부산",
-   "arrivalCode": "KIX",
-   "arrivalName": "오사카",
-   "countryName": "일본",
-   "airline": "에어부산",
-   "departDate": "2027-01-04",
-   "returnDate": "2027-01-07",
-   "dateLabel": "2027-01-04 출발 · 2027-01-07 귀국",
-   "tripDays": 4,
-   "price": 485900,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 24,
-   "discountRate": 45,
-   "region": "일본",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22KIX%22%2C%22departureDate%22%3A%222027-01-04%22%2C%22arrivalDate%22%3A%222027-01-07%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-18T20:07:22+09:00",
-   "flags": [
-    "closingSoon"
-   ]
   },
   {
    "id": "modetour:20044495",
@@ -16455,29 +16103,29 @@
    "flags": []
   },
   {
-   "id": "modetour:20067062",
+   "id": "modetour:20185015",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
    "departureCode": "ICN",
    "departureName": "인천",
-   "arrivalCode": "CXR",
-   "arrivalName": "나트랑",
-   "countryName": "베트남",
+   "arrivalCode": "SAI",
+   "arrivalName": "씨엠립",
+   "countryName": "캄보디아",
    "airline": "트리니티 항공",
-   "departDate": "2027-01-19",
-   "returnDate": "2027-01-23",
-   "dateLabel": "2027-01-19 출발 · 2027-01-23 귀국",
+   "departDate": "2027-01-20",
+   "returnDate": "2027-01-24",
+   "dateLabel": "2027-01-20 출발 · 2027-01-24 귀국",
    "tripDays": 5,
    "price": 499000,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 2,
-   "discountRate": 78,
+   "seatsLeft": 10,
+   "discountRate": 53,
    "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22CXR%22%2C%22departureDate%22%3A%222027-01-19%22%2C%22arrivalDate%22%3A%222027-01-23%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-30T11:44:06+09:00",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22SAI%22%2C%22departureDate%22%3A%222027-01-20%22%2C%22arrivalDate%22%3A%222027-01-24%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
    "flags": [
-    "closingSoon"
+    "new"
    ]
   },
   {
@@ -16557,6 +16205,32 @@
    "flags": []
   },
   {
+   "id": "modetour:20128794",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "FUK",
+   "arrivalName": "후쿠오카",
+   "countryName": "일본",
+   "airline": "트리니티 항공",
+   "departDate": "2027-01-28",
+   "returnDate": "2027-01-31",
+   "dateLabel": "2027-01-28 출발 · 2027-01-31 귀국",
+   "tripDays": 4,
+   "price": 499000,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 4,
+   "discountRate": 38,
+   "region": "일본",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22FUK%22%2C%22departureDate%22%3A%222027-01-28%22%2C%22arrivalDate%22%3A%222027-01-31%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new"
+   ]
+  },
+  {
    "id": "modetour:20135652",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -16603,32 +16277,6 @@
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22CTS%22%2C%22departureDate%22%3A%222027-01-10%22%2C%22arrivalDate%22%3A%222027-01-13%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-30T09:29:51+09:00",
    "flags": []
-  },
-  {
-   "id": "modetour:20084930",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "PUS",
-   "departureName": "부산",
-   "arrivalCode": "CXR",
-   "arrivalName": "나트랑",
-   "countryName": "베트남",
-   "airline": "비엣젯항공",
-   "departDate": "2027-01-13",
-   "returnDate": "2027-01-17",
-   "dateLabel": "2027-01-13 출발 · 2027-01-17 귀국",
-   "tripDays": 5,
-   "price": 500000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 2,
-   "discountRate": 61,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22CXR%22%2C%22departureDate%22%3A%222027-01-13%22%2C%22arrivalDate%22%3A%222027-01-17%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-24T20:31:45+09:00",
-   "flags": [
-    "closingSoon"
-   ]
   },
   {
    "id": "modetour:20046307",
@@ -18523,6 +18171,33 @@
    ]
   },
   {
+   "id": "modetour:20067392",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "CXR",
+   "arrivalName": "나트랑",
+   "countryName": "베트남",
+   "airline": "비엣젯항공",
+   "departDate": "2027-01-20",
+   "returnDate": "2027-01-23",
+   "dateLabel": "2027-01-20 출발 · 2027-01-23 귀국",
+   "tripDays": 5,
+   "price": 510000,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 3,
+   "discountRate": 20,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22CXR%22%2C%22departureDate%22%3A%222027-01-20%22%2C%22arrivalDate%22%3A%222027-01-23%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new",
+    "closingSoon"
+   ]
+  },
+  {
    "id": "modetour:20042226",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -18761,6 +18436,58 @@
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22CHI%22%2C%22arrivalCity%22%3A%22CAN%22%2C%22departureDate%22%3A%222027-02-11%22%2C%22arrivalDate%22%3A%222027-02-15%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-22T14:43:58+09:00",
    "flags": []
+  },
+  {
+   "id": "modetour:20023351",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "DPS",
+   "arrivalName": "발리",
+   "countryName": "인도네시아",
+   "airline": "제주항공",
+   "departDate": "2027-01-21",
+   "returnDate": "2027-01-24",
+   "dateLabel": "2027-01-21 출발 · 2027-01-24 귀국",
+   "tripDays": 5,
+   "price": 522800,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 4,
+   "discountRate": null,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DPS%22%2C%22departureDate%22%3A%222027-01-21%22%2C%22arrivalDate%22%3A%222027-01-24%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new"
+   ]
+  },
+  {
+   "id": "modetour:20023515",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "DPS",
+   "arrivalName": "발리",
+   "countryName": "인도네시아",
+   "airline": "제주항공",
+   "departDate": "2027-01-21",
+   "returnDate": "2027-01-25",
+   "dateLabel": "2027-01-21 출발 · 2027-01-25 귀국",
+   "tripDays": 6,
+   "price": 522800,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 4,
+   "discountRate": null,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DPS%22%2C%22departureDate%22%3A%222027-01-21%22%2C%22arrivalDate%22%3A%222027-01-25%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new"
+   ]
   },
   {
    "id": "modetour:20111702",
@@ -20494,6 +20221,33 @@
    "flags": []
   },
   {
+   "id": "modetour:20060185",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "HAN",
+   "arrivalName": "하노이",
+   "countryName": "베트남",
+   "airline": "파라타항공",
+   "departDate": "2027-01-20",
+   "returnDate": "2027-01-23",
+   "dateLabel": "2027-01-20 출발 · 2027-01-23 귀국",
+   "tripDays": 5,
+   "price": 553600,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 8,
+   "discountRate": 77,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-20%22%2C%22arrivalDate%22%3A%222027-01-23%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "prevPrice": 603800,
+   "firstSeen": "2026-12-30T18:49:26+09:00",
+   "flags": [
+    "priceDrop"
+   ]
+  },
+  {
    "id": "modetour:20054342",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -20543,6 +20297,32 @@
    "firstSeen": "2026-12-30T11:44:06+09:00",
    "flags": [
     "closingSoon"
+   ]
+  },
+  {
+   "id": "modetour:20064781",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "HAN",
+   "arrivalName": "하노이",
+   "countryName": "베트남",
+   "airline": "제주항공",
+   "departDate": "2027-01-20",
+   "returnDate": "2027-01-24",
+   "dateLabel": "2027-01-20 출발 · 2027-01-24 귀국",
+   "tripDays": 5,
+   "price": 556300,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 5,
+   "discountRate": null,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-20%22%2C%22arrivalDate%22%3A%222027-01-24%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new"
    ]
   },
   {
@@ -21080,6 +20860,33 @@
    "flags": []
   },
   {
+   "id": "modetour:20181064",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "DAD",
+   "arrivalName": "다낭",
+   "countryName": "베트남",
+   "airline": "이스타항공",
+   "departDate": "2027-01-20",
+   "returnDate": "2027-01-24",
+   "dateLabel": "2027-01-20 출발 · 2027-01-24 귀국",
+   "tripDays": 5,
+   "price": 577000,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 2,
+   "discountRate": null,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-20%22%2C%22arrivalDate%22%3A%222027-01-24%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new",
+    "closingSoon"
+   ]
+  },
+  {
    "id": "modetour:20053732",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -21412,12 +21219,14 @@
    "price": 590000,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 4,
+   "seatsLeft": 3,
    "discountRate": null,
    "region": "일본",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22TAE%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22CTS%22%2C%22departureDate%22%3A%222027-01-17%22%2C%22arrivalDate%22%3A%222027-01-20%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-22T14:43:58+09:00",
-   "flags": []
+   "flags": [
+    "closingSoon"
+   ]
   },
   {
    "id": "ttang:7C2303ICNCXR-G2",
@@ -21490,6 +21299,32 @@
    "firstSeen": "2026-12-29T01:23:08+09:00",
    "flags": [
     "closingSoon"
+   ]
+  },
+  {
+   "id": "modetour:20179002",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "TAE",
+   "departureName": "대구",
+   "arrivalCode": "CTS",
+   "arrivalName": "삿포로",
+   "countryName": "일본",
+   "airline": "트리니티 항공",
+   "departDate": "2027-01-28",
+   "returnDate": "2027-01-31",
+   "dateLabel": "2027-01-28 출발 · 2027-01-31 귀국",
+   "tripDays": 4,
+   "price": 590000,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 4,
+   "discountRate": null,
+   "region": "일본",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22TAE%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22CTS%22%2C%22departureDate%22%3A%222027-01-28%22%2C%22arrivalDate%22%3A%222027-01-31%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new"
    ]
   },
   {
@@ -22413,7 +22248,7 @@
    "price": 601800,
    "priceNote": "왕복 · 유류·제세 포함 총액",
    "minPax": 1,
-   "seatsLeft": 7,
+   "seatsLeft": 4,
    "discountRate": 42,
    "region": "중국·대만·홍콩",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22CHI%22%2C%22arrivalCity%22%3A%22TPE%22%2C%22departureDate%22%3A%222027-02-09%22%2C%22arrivalDate%22%3A%222027-02-12%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
@@ -22906,30 +22741,6 @@
    "region": "일본",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22NRT%22%2C%22departureDate%22%3A%222027-01-16%22%2C%22arrivalDate%22%3A%222027-01-19%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-20T13:35:09+09:00",
-   "flags": []
-  },
-  {
-   "id": "modetour:20060185",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "HAN",
-   "arrivalName": "하노이",
-   "countryName": "베트남",
-   "airline": "파라타항공",
-   "departDate": "2027-01-20",
-   "returnDate": "2027-01-23",
-   "dateLabel": "2027-01-20 출발 · 2027-01-23 귀국",
-   "tripDays": 5,
-   "price": 603800,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 8,
-   "discountRate": 78,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-20%22%2C%22arrivalDate%22%3A%222027-01-23%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-30T18:49:26+09:00",
    "flags": []
   },
   {
@@ -23595,30 +23406,6 @@
    "flags": []
   },
   {
-   "id": "modetour:20061244",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "DAD",
-   "arrivalName": "다낭",
-   "countryName": "베트남",
-   "airline": "트리니티 항공",
-   "departDate": "2027-01-19",
-   "returnDate": "2027-01-22",
-   "dateLabel": "2027-01-19 출발 · 2027-01-22 귀국",
-   "tripDays": 4,
-   "price": 624800,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 11,
-   "discountRate": 77,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-19%22%2C%22arrivalDate%22%3A%222027-01-22%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-30T11:44:06+09:00",
-   "flags": []
-  },
-  {
    "id": "modetour:20067064",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -23641,6 +23428,33 @@
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22CXR%22%2C%22departureDate%22%3A%222027-01-15%22%2C%22arrivalDate%22%3A%222027-01-19%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-28T15:03:29+09:00",
    "flags": [
+    "closingSoon"
+   ]
+  },
+  {
+   "id": "modetour:20067041",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "CXR",
+   "arrivalName": "나트랑",
+   "countryName": "베트남",
+   "airline": "트리니티 항공",
+   "departDate": "2027-01-20",
+   "returnDate": "2027-01-24",
+   "dateLabel": "2027-01-20 출발 · 2027-01-24 귀국",
+   "tripDays": 5,
+   "price": 629000,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 1,
+   "discountRate": 71,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22CXR%22%2C%22departureDate%22%3A%222027-01-20%22%2C%22arrivalDate%22%3A%222027-01-24%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new",
     "closingSoon"
    ]
   },
@@ -23937,6 +23751,33 @@
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-14%22%2C%22arrivalDate%22%3A%222027-01-17%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-27T04:14:01+09:00",
    "flags": []
+  },
+  {
+   "id": "modetour:20066312",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "DAD",
+   "arrivalName": "다낭",
+   "countryName": "베트남",
+   "airline": "진에어",
+   "departDate": "2027-01-20",
+   "returnDate": "2027-01-23",
+   "dateLabel": "2027-01-20 출발 · 2027-01-23 귀국",
+   "tripDays": 5,
+   "price": 642000,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 3,
+   "discountRate": null,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-20%22%2C%22arrivalDate%22%3A%222027-01-23%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new",
+    "closingSoon"
+   ]
   },
   {
    "id": "modetour:20059932",
@@ -24333,6 +24174,62 @@
    ]
   },
   {
+   "id": "modetour:20071132",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "HAN",
+   "arrivalName": "하노이",
+   "countryName": "베트남",
+   "airline": "베트남 항공",
+   "departDate": "2027-01-11",
+   "returnDate": "2027-01-14",
+   "dateLabel": "2027-01-11 출발 · 2027-01-14 귀국",
+   "tripDays": 5,
+   "price": 661500,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 3,
+   "discountRate": 62,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-11%22%2C%22arrivalDate%22%3A%222027-01-14%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "prevPrice": 729000,
+   "firstSeen": "2026-12-23T21:58:22+09:00",
+   "flags": [
+    "priceDrop",
+    "closingSoon"
+   ]
+  },
+  {
+   "id": "modetour:20071173",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "HAN",
+   "arrivalName": "하노이",
+   "countryName": "베트남",
+   "airline": "베트남 항공",
+   "departDate": "2027-01-13",
+   "returnDate": "2027-01-16",
+   "dateLabel": "2027-01-13 출발 · 2027-01-16 귀국",
+   "tripDays": 5,
+   "price": 661500,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 1,
+   "discountRate": 62,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-13%22%2C%22arrivalDate%22%3A%222027-01-16%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "prevPrice": 729000,
+   "firstSeen": "2026-12-24T20:31:45+09:00",
+   "flags": [
+    "priceDrop",
+    "closingSoon"
+   ]
+  },
+  {
    "id": "modetour:20062053",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -24675,6 +24572,32 @@
    "flags": []
   },
   {
+   "id": "modetour:20308589",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "CRK",
+   "arrivalName": "클락",
+   "countryName": "필리핀",
+   "airline": "제주항공",
+   "departDate": "2027-01-20",
+   "returnDate": "2027-01-24",
+   "dateLabel": "2027-01-20 출발 · 2027-01-24 귀국",
+   "tripDays": 5,
+   "price": 673480,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 4,
+   "discountRate": 58,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22CRK%22%2C%22departureDate%22%3A%222027-01-20%22%2C%22arrivalDate%22%3A%222027-01-24%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new"
+   ]
+  },
+  {
    "id": "modetour:20062910",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -24993,6 +24916,34 @@
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22PUS%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-09%22%2C%22arrivalDate%22%3A%222027-01-13%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-24T20:31:45+09:00",
    "flags": []
+  },
+  {
+   "id": "modetour:20071215",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "HAN",
+   "arrivalName": "하노이",
+   "countryName": "베트남",
+   "airline": "베트남 항공",
+   "departDate": "2027-01-15",
+   "returnDate": "2027-01-18",
+   "dateLabel": "2027-01-15 출발 · 2027-01-18 귀국",
+   "tripDays": 5,
+   "price": 701500,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 2,
+   "discountRate": 59,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-15%22%2C%22arrivalDate%22%3A%222027-01-18%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "prevPrice": 769000,
+   "firstSeen": "2026-12-28T15:03:29+09:00",
+   "flags": [
+    "priceDrop",
+    "closingSoon"
+   ]
   },
   {
    "id": "modetour:20053721",
@@ -25357,6 +25308,33 @@
    ]
   },
   {
+   "id": "modetour:20066566",
+   "source": "modetour",
+   "sourceLabel": "모두투어 공동구매",
+   "departureCode": "CJJ",
+   "departureName": "청주",
+   "arrivalCode": "DAD",
+   "arrivalName": "다낭",
+   "countryName": "베트남",
+   "airline": "에어로케이",
+   "departDate": "2027-01-20",
+   "returnDate": "2027-01-24",
+   "dateLabel": "2027-01-20 출발 · 2027-01-24 귀국",
+   "tripDays": 5,
+   "price": 716000,
+   "priceNote": "왕복 · 유류·제세 포함 총액",
+   "minPax": 1,
+   "seatsLeft": 1,
+   "discountRate": 24,
+   "region": "동남아",
+   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22CJJ%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-20%22%2C%22arrivalDate%22%3A%222027-01-24%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
+   "firstSeen": "2026-12-31T02:30:04+09:00",
+   "flags": [
+    "new",
+    "closingSoon"
+   ]
+  },
+  {
    "id": "modetour:20050744",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -25546,84 +25524,6 @@
    "region": "중국·대만·홍콩",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22CJJ%22%2C%22continentCode%22%3A%22CHI%22%2C%22arrivalCity%22%3A%22TPE%22%2C%22departureDate%22%3A%222027-02-26%22%2C%22arrivalDate%22%3A%222027-03-01%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-22T14:43:58+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
-   "id": "modetour:20070992",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "HAN",
-   "arrivalName": "하노이",
-   "countryName": "베트남",
-   "airline": "베트남 항공",
-   "departDate": "2027-01-04",
-   "returnDate": "2027-01-07",
-   "dateLabel": "2027-01-04 출발 · 2027-01-07 귀국",
-   "tripDays": 5,
-   "price": 729000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 2,
-   "discountRate": 62,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-04%22%2C%22arrivalDate%22%3A%222027-01-07%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-18T20:07:22+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
-   "id": "modetour:20071132",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "HAN",
-   "arrivalName": "하노이",
-   "countryName": "베트남",
-   "airline": "베트남 항공",
-   "departDate": "2027-01-11",
-   "returnDate": "2027-01-14",
-   "dateLabel": "2027-01-11 출발 · 2027-01-14 귀국",
-   "tripDays": 5,
-   "price": 729000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 3,
-   "discountRate": 62,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-11%22%2C%22arrivalDate%22%3A%222027-01-14%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-23T21:58:22+09:00",
-   "flags": [
-    "closingSoon"
-   ]
-  },
-  {
-   "id": "modetour:20071173",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "HAN",
-   "arrivalName": "하노이",
-   "countryName": "베트남",
-   "airline": "베트남 항공",
-   "departDate": "2027-01-13",
-   "returnDate": "2027-01-16",
-   "dateLabel": "2027-01-13 출발 · 2027-01-16 귀국",
-   "tripDays": 5,
-   "price": 729000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 1,
-   "discountRate": 62,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-13%22%2C%22arrivalDate%22%3A%222027-01-16%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-24T20:31:45+09:00",
    "flags": [
     "closingSoon"
    ]
@@ -26130,32 +26030,6 @@
    "url": "https://www.ttang.com/ttangair/search/discount/index.do?dep0=ICN&schMultiArrCityCode=IST",
    "firstSeen": "2026-12-29T16:43:52+09:00",
    "flags": []
-  },
-  {
-   "id": "modetour:20071215",
-   "source": "modetour",
-   "sourceLabel": "모두투어 공동구매",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "HAN",
-   "arrivalName": "하노이",
-   "countryName": "베트남",
-   "airline": "베트남 항공",
-   "departDate": "2027-01-15",
-   "returnDate": "2027-01-18",
-   "dateLabel": "2027-01-15 출발 · 2027-01-18 귀국",
-   "tripDays": 5,
-   "price": 769000,
-   "priceNote": "왕복 · 유류·제세 포함 총액",
-   "minPax": 1,
-   "seatsLeft": 2,
-   "discountRate": 59,
-   "region": "동남아",
-   "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22HAN%22%2C%22departureDate%22%3A%222027-01-15%22%2C%22arrivalDate%22%3A%222027-01-18%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
-   "firstSeen": "2026-12-28T15:03:29+09:00",
-   "flags": [
-    "closingSoon"
-   ]
   },
   {
    "id": "ttang:KE2183ICNHIJ-G1",
