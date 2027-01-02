@@ -1,27 +1,27 @@
 {
- "generatedAt": "2027-01-02T06:47:40+09:00",
+ "generatedAt": "2027-01-02T11:20:56+09:00",
  "sources": {
   "ttang": {
    "label": "땡처리닷컴",
    "ok": true,
    "count": 63,
-   "checkedAt": "2027-01-02T06:47:20+09:00",
+   "checkedAt": "2027-01-02T11:20:55+09:00",
    "error": null,
    "stale": false
   },
   "modetour": {
    "label": "모두투어 공동구매",
-   "ok": true,
+   "ok": false,
    "count": 1060,
-   "checkedAt": "2027-01-02T06:47:39+09:00",
-   "error": null,
-   "stale": false
+   "checkedAt": "2027-01-02T11:20:56+09:00",
+   "error": "HTTP 403 Forbidden (https://www.modetour.com/api/website/mode-header)",
+   "stale": true
   },
   "koreanair": {
    "label": "대한항공 프로모션",
    "ok": false,
    "count": 1,
-   "checkedAt": "2027-01-02T06:47:40+09:00",
+   "checkedAt": "2027-01-02T11:20:56+09:00",
    "error": "HTTP 403 Forbidden (https://www.koreanair.com/contents/promotion/list)",
    "stale": true
   },
@@ -29,7 +29,7 @@
    "label": "항공사 프로모션 큐레이션",
    "ok": true,
    "count": 10,
-   "checkedAt": "2027-01-02T06:47:40+09:00",
+   "checkedAt": "2027-01-02T11:20:56+09:00",
    "error": null,
    "stale": false
   }
@@ -5897,29 +5897,6 @@
    "flags": []
   },
   {
-   "id": "ttang:HX0625ICNHKG-G3",
-   "source": "ttang",
-   "sourceLabel": "땡처리닷컴",
-   "departureCode": "ICN",
-   "departureName": "인천",
-   "arrivalCode": "HKG",
-   "arrivalName": "홍콩",
-   "airline": "홍콩항공",
-   "departDate": "2027-01-17",
-   "returnDate": null,
-   "dateLabel": "2027-01-17 ~ 2027-02-28 출발 가능",
-   "tripDays": null,
-   "price": 375000,
-   "priceNote": "왕복 · 세금 포함 최저가~",
-   "minPax": 1,
-   "seatsLeft": null,
-   "discountRate": null,
-   "region": "중국·대만·홍콩",
-   "url": "https://www.ttang.com/ttangair/search/discount/index.do?dep0=ICN&schMultiArrCityCode=HKG",
-   "firstSeen": "2026-12-29T01:23:08+09:00",
-   "flags": []
-  },
-  {
    "id": "modetour:20298882",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -7840,6 +7817,29 @@
    "flags": []
   },
   {
+   "id": "ttang:HX0625ICNHKG-G3",
+   "source": "ttang",
+   "sourceLabel": "땡처리닷컴",
+   "departureCode": "ICN",
+   "departureName": "인천",
+   "arrivalCode": "HKG",
+   "arrivalName": "홍콩",
+   "airline": "홍콩항공",
+   "departDate": "2027-01-17",
+   "returnDate": null,
+   "dateLabel": "2027-01-17 ~ 2027-02-28 출발 가능",
+   "tripDays": null,
+   "price": 395000,
+   "priceNote": "왕복 · 세금 포함 최저가~",
+   "minPax": 1,
+   "seatsLeft": null,
+   "discountRate": null,
+   "region": "중국·대만·홍콩",
+   "url": "https://www.ttang.com/ttangair/search/discount/index.do?dep0=ICN&schMultiArrCityCode=HKG",
+   "firstSeen": "2026-12-29T01:23:08+09:00",
+   "flags": []
+  },
+  {
    "id": "modetour:20069084",
    "source": "modetour",
    "sourceLabel": "모두투어 공동구매",
@@ -8104,7 +8104,9 @@
    "region": "동남아",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22SAI%22%2C%22departureDate%22%3A%222027-01-09%22%2C%22arrivalDate%22%3A%222027-01-13%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-22T14:43:58+09:00",
-   "flags": []
+   "flags": [
+    "closingSoon"
+   ]
   },
   {
    "id": "modetour:20092623",
@@ -8128,7 +8130,9 @@
    "region": "일본",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22JPN%22%2C%22arrivalCity%22%3A%22CTS%22%2C%22departureDate%22%3A%222027-01-09%22%2C%22arrivalDate%22%3A%222027-01-12%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2026-12-23T14:53:44+09:00",
-   "flags": []
+   "flags": [
+    "closingSoon"
+   ]
   },
   {
    "id": "modetour:20136771",
@@ -15961,9 +15965,7 @@
    "region": "동남아",
    "url": "https://www.modetour.com/flights/discount-flight?query=%7B%22departureCity%22%3A%22ICN%22%2C%22continentCode%22%3A%22ASIA%22%2C%22arrivalCity%22%3A%22DAD%22%2C%22departureDate%22%3A%222027-01-22%22%2C%22arrivalDate%22%3A%222027-01-26%22%2C%22page%22%3A1%2C%22itemCount%22%3A200%2C%22sort%22%3A%22Lowest%22%7D",
    "firstSeen": "2027-01-02T06:47:40+09:00",
-   "flags": [
-    "new"
-   ]
+   "flags": []
   },
   {
    "id": "modetour:20164274",
